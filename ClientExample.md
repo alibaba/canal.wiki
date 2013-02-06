@@ -143,5 +143,5 @@ X : 2013-02-05 23:29:46    update=true</pre>
 </div>
     
   <div class="attachments">
-<a href="http://dl.iteye.com/topics/download/7a893f19-bafb-313a-8a7a-e371a4265ad9">canal.sample.tar.gz</a> (2.2 KB)
+<a href="http://dl.iteye.com/topics/download/f49b306c-c185-3cce-abd9-4d76733fc076">canal.sample.tar.gz</a> (2.2 KB)
   </div>
