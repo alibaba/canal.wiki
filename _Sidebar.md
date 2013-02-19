@@ -1,4 +1,4 @@
 <h3>Table of Contents</h3>
-* [[canal介绍]]
+* [[Home]]
 * [[QuickStart]]
 * [[ClientExample]]
