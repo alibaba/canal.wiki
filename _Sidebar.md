@@ -4,4 +4,4 @@
 * [[QuickStart]]
 * [[ClientExample]]
 * [[AdminGuide]]
-* [[releasenotes]]
+* [[Releasenotes] http://alibaba.github.com/canal/release.html]
