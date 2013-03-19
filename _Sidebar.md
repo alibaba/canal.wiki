@@ -4,4 +4,4 @@
 * [[QuickStart]]
 * [[ClientExample]]
 * [[AdminGuide]]
-* "Releasenotes":http://alibaba.github.com/canal/release.html
+* <a href="http://alibaba.github.com/canal/release.html">ReleaseNotes</a>
