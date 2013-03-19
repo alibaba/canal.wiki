@@ -5,3 +5,4 @@
 * [[ClientExample]]
 * [[AdminGuide]]
 * <a href="http://alibaba.github.com/canal/release.html">ReleaseNotes</a>
+* <a href="https://github.com/alibaba/canal/tree/gh-pages/download">Download</a>
