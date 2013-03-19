@@ -3,3 +3,5 @@
 * [[Introduction]]
 * [[QuickStart]]
 * [[ClientExample]]
+* [[AdminGuide]]
+* [[releasenotes]]
