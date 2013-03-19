@@ -18,3 +18,8 @@ See the page for quick start: [[QuickStart]].
 
 <h1>ClientExample</h1>
 See the page for quick start: [[ClientExample]].
+
+<h1>AdminGuide</h1>
+See the page for admin deploy guide : [[AdminGuide]]
+--------
+<h3>最新更新：cancal QQ讨论群已经建立，群号：161559791 ，欢迎加入进行技术讨论。</h3>
