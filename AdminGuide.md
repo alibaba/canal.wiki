@@ -330,7 +330,7 @@ mysql 数据解析关注的表，Perl正则表达式.<br>
 1. &nbsp;所有表：.* &nbsp; or &nbsp;.*\\..*<br>
 2. &nbsp;canal schema下所有表： canal\\..*<br>
 3. &nbsp;canal下的以canal打头的表：canal\\.canal.*<br>
-4. &nbsp;canal schema下的一张表：canal.test1
+4. &nbsp;canal schema下的一张表：canal.test1<br>
 5. &nbsp;多个规则组合使用：canal\\..*,mysql.test1,mysql.test2 (逗号分隔)
 </td>
 <td>.*\\..*</td>
