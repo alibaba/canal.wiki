@@ -1,3 +1,4 @@
+-------
 <h1>前言</h1>
 在看这篇文章之前，非常建议你先阅读一下[[Introduction]]和[[AdminGuide]]，初步了解一下canal. 
 
