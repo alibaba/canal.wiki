@@ -1,6 +1,5 @@
-
 <h1>前言</h1>
-在看这篇文章之前，非常建议你先阅读一下[[Introduction]]和[[AdminGuide]]，了解一下canal的基本设计思路和运维. 
+在看这篇文章之前，非常建议你先阅读一下[[Introduction]]和[[AdminGuide]]，初步了解一下canal. 
 
 <h1>设计</h1>
 <p><img src="http://dl.iteye.com/upload/attachment/0082/5187/c896f81c-b5cd-3ad6-8046-464fd38e4d6c.jpg" style="font-size: 12px; line-height: 1.5;" width="534" height="232" alt=""><br> 说明：</p>
