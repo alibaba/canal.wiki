@@ -13,8 +13,10 @@ FLUSH PRIVILEGES;</pre>
 <p>针对已有的账户可通过grant
 <h2>启动步骤：</h2>
 <p>1.  下载canal</p>
-<p>下载部署包</p>
-<pre name="code" class="java">wget http://canal4mysql.googlecode.com/files/canal.deployer-1.0.1.tar.gz</pre>
+<p>直接下载</p>
+访问：https://github.com/alibaba/canal/tree/gh-pages/download ，会列出所有历史的发布版本包
+下载方式，比如以1.0.2版本为例子：
+<pre name="code" class="java">wget https://raw.github.com/alibaba/canal/gh-pages/download/canal.deployer-1.0.2.tar.gz</pre>
 <p>or </p>
 <p>自己编译 </p>
 <pre name="code" class="java">git clone git@github.com:alibabatech/canal.git
