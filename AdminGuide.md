@@ -131,7 +131,7 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-03-19 15:03 logs</pre>
 <tr>
 <td>canal.instance.global.spring.xml</td>
 <td>全局的spring配置方式的组件文件</td>
-<td>classpath:spring/memory-instance.xml <br> (spring目录相对于canal.conf.dir)</td>
+<td>classpath:spring/file-instance.xml <br> (spring目录相对于canal.conf.dir)</td>
 </tr>
 <tr>
 <td>canal.instance.example.mode<br>canal.instance.example.lazy<br>canal.instance.example.spring.xml<br>.....</td>
@@ -171,6 +171,16 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-03-19 15:03 logs</pre>
 <tr>
 <td>canal.zookeeper.flush.period</td>
 <td>canal持久化数据到zookeeper上的更新频率，单位毫秒</td>
+<td>1000</td>
+</tr>
+<tr>
+<td>canal.file.data.dir</td>
+<td>canal持久化数据到file上的目录</td>
+<td>../conf (默认和instance.properties为同一目录，方便运维和备份)</td>
+</tr>
+<tr>
+<td>canal.file.flush.period</td>
+<td>canal持久化数据到file上的更新频率，单位毫秒</td>
 <td>1000</td>
 </tr>
 <tr>
@@ -357,6 +367,7 @@ mysql 数据解析关注的表，Perl正则表达式.<br>
 <p>目前默认支持的instance.xml有以下几种：</p>
 <ol>
 <li>spring/memory-instance.xml</li>
+<li>spring/file-instance.xml</li>
 <li>spring/default-instance.xml</li>
 <li>spring/group-instance.xml</li>
 </ol>
@@ -370,6 +381,7 @@ mysql 数据解析关注的表，Perl正则表达式.<br>
 <li>memory  (memory-instance.xml中使用)</li>
 <li>zookeeper</li>
 <li>mixed  </li>
+<li>file (file-instance.xml中使用，集合了file+memory模式，先写内存，定时刷新数据到本地file上)</li>
 <li>period   (default-instance.xml中使用，集合了zookeeper+memory模式，先写内存，定时刷新数据到zookeeper上)</li>
 </ul>
 <p>-------------------</p>
@@ -377,6 +389,11 @@ mysql 数据解析关注的表，Perl正则表达式.<br>
 <p>   所有的组件(parser , sink , store)都选择了内存版模式，记录位点的都选择了memory模式，重启后又会回到初始位点进行解析 </p>
 <p>   特点：速度最快，依赖最少(不需要zookeeper)</p>
 <p>   场景：一般应用在quickstart，或者是出现问题后，进行数据分析的场景，不应该将其应用于生产环境</p>
+<p> </p>
+<p>file-instance.xml介绍：</p>
+<p>   所有的组件(parser , sink , store)都选择了基于file持久化模式，注意，不支持HA机制. </p>
+<p>   特点：支持单机持久化</p>
+<p>   场景：生产环境，无HA需求，简单可用. </p>
 <p> </p>
 <p>default-instance.xml介绍：</p>
 <p>   所有的组件(parser , sink , store)都选择了持久化模式，目前持久化的方式主要是写入zookeeper，保证数据集群共享. </p>
