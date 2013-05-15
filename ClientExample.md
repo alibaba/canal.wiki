@@ -1,13 +1,14 @@
 <h1>ClientSample</h1>
 
 <h2>直接使用canal.example工程</h2>
-a.  首先启动Canal Server，可参见[[QuickStart]]
-b. <br/>
+a.  首先启动Canal Server，可参见[[QuickStart]] <br/>
+b.  <br/>
 <ol>
 <li>可以在eclipse里，直接打开com.alibaba.otter.canal.example.SimpleCanalClientTest，直接运行</li>
 <li>下载example包: https://github.com/alibaba/canal/tree/gh-pages/download，解压缩后，直接运行startup.sh脚本</li>
 </ol>
-就可以在控制台或者logs中看到： 
+c. 触发数据变更
+d. 在控制台或者logs中查看，可以看到如下信息 ： 
 <pre class="java" name="code">
 ================&gt; binlog[mysql-bin.002579:508882822] , name[retl,xdual] , eventType : UPDATE , executeTime : 1368607728000 , delay : 4270ms
 -------&gt; before
