@@ -109,7 +109,7 @@ public class SimpleCanalClientExample {
 }</pre>
 <p> </p>
 <p>4. 运行Client</p>
-<p>首先启动Canal Server，可参加QuickStart : <a style="line-height: 1.5;" href="/blogs/1796070">http://agapple.iteye.com/blogs/1796070</a></p>
+<p>首先启动Canal Server，可参见[[QuickStart]]
 <p>启动Canal Client后，可以从控制台从看到类似消息：</p>
 <pre name="code" class="java">empty count : 1
 empty count : 2
