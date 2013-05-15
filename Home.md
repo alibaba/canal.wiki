@@ -22,17 +22,16 @@ See the page for quick start: [[ClientExample]].
 <h1>AdminGuide</h1>
 See the page for admin deploy guide : [[AdminGuide]]
 
-<h1>版本列表: </h1>
+<h1>版本相关: </h1>
 1. 建议版本：1.0.5
 2. 下载发布包：<a href="https://github.com/alibaba/canal/tree/gh-pages/download">download</href>
-
-maven依赖 
+3. maven依赖 
 <pre name="wiki-code" class="java">&lt;dependency&gt;
     &lt;groupId&gt;com.alibaba.otter&lt;/groupId&gt;
     &lt;artifactId&gt;canal.client&lt;/artifactId&gt;
     &lt;version&gt;1.0.5&lt;/version&gt;
 &lt;/dependency&gt;</pre>
+4. 详细的issues列表可查看：<a href="http://alibaba.github.io/canal/release.html">ReleaseNotes</href>
 
-详细的issues列表可查看：<a href="http://alibaba.github.io/canal/release.html">ReleaseNotes</href>
 --------
 <h3>最新更新：canal QQ讨论群已经建立，群号：161559791 ，欢迎加入进行技术讨论。</h3>
