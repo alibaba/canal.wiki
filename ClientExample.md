@@ -1,9 +1,8 @@
 <h1>ClientSample</h1>
 
 <h2>直接使用canal.example工程</h2>
-
-1.  首先启动Canal Server，可参见[[QuickStart]]
-2.  
+a.  首先启动Canal Server，可参见[[QuickStart]]
+b. <br/>
 <ol>
 <li>可以在eclipse里，直接打开com.alibaba.otter.canal.example.SimpleCanalClientTest，直接运行</li>
 <li>下载example包: https://github.com/alibaba/canal/tree/gh-pages/download，解压缩后，直接运行startup.sh脚本</li>
