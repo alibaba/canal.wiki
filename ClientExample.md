@@ -5,6 +5,7 @@ a.  首先启动Canal Server，可参见[[QuickStart]] <br/>
 b.  <br/>
 <ol>
 <li>可以在eclipse里，直接打开com.alibaba.otter.canal.example.SimpleCanalClientTest，直接运行</li>
+<li>在工程的example目录下运行命令行：mvn exec:java -Dexec.mainClass="com.alibaba.otter.canal.example.SimpleCanalClientTest"</li>
 <li>下载example包: https://github.com/alibaba/canal/tree/gh-pages/download，解压缩后，直接运行startup.sh脚本</li>
 </ol>
 c. 触发数据变更
