@@ -40,6 +40,11 @@ Query/XId </pre>
 <li>PREVIOUS_GTIDS_LOG_EVENT = 35</li>
 </ul>
 <p>   目前gtid协议只是解析，并没有使用GTID发起COM_BINLOG_DUMP，后续会考虑支持. </p>
+<p>5.  新增type :  TIME2/DATETIME2/TIMESTAMP2</p>
+<pre name="code" class="java">    public static final int    MYSQL_TYPE_TIMESTAMP2    = 17;
+    public static final int    MYSQL_TYPE_DATETIME2     = 18;
+    public static final int    MYSQL_TYPE_TIME2         = 19;</pre>
+<p> 新增了3种mysql type类型，和5.5之前的有不同的存储格式，最可恶的是居然是采用了Big-Endian，和之前的所有事件解析litten-Endian形成一个对比，不知道mysql那帮人怎么想的</p>
 <p> </p>
 <h1>测试</h1>
 <p>1.  mysql版本: 5.6.10</p>
