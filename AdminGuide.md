@@ -21,9 +21,9 @@ FLUSH PRIVILEGES; </pre>
 <h1>部署</h1>
 <h3>1. 获取发布包</h3>
 <p style="font-size: 14px;">方法1： (直接下载)</p>
-<p style="font-size: 14px;">访问：<a style="font-size: 12px; line-height: 1.5;" href="https://github.com/alibaba/canal/tree/gh-pages/download">https://github.com/alibaba/canal/tree/gh-pages/download</a> ，会列出所有历史的发布版本包</p>
+<p style="font-size: 14px;">访问：<a style="font-size: 12px; line-height: 1.5;" href="https://github.com/agapple/canal_download">download</a> ，会列出所有历史的发布版本包</p>
 <p style="font-size: 14px;">下载方式，比如以1.0.2版本为例子： </p>
-<pre class="java" name="code">wget https://raw.github.com/alibaba/canal/gh-pages/download/canal.deployer-1.0.2.tar.gz</pre>
+<pre class="java" name="code">https://raw.github.com/agapple/canal_download/master/canal.deployer-1.0.5.tar.gz</pre>
 <p style="font-size: 14px;">方法2:  (自己编译)</p>
 <pre class="java" name="code">git clone git@github.com:alibaba/canal.git
 git co canal-$version #切换到对应的版本上
