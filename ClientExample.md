@@ -7,7 +7,7 @@ b.  <br/>
 <li>可以在eclipse里，直接打开com.alibaba.otter.canal.example.SimpleCanalClientTest，直接运行</li>
 <li>在工程的example目录下运行命令行：
 <pre class="java" name="code">mvn exec:java -Dexec.mainClass="com.alibaba.otter.canal.example.SimpleCanalClientTest"</li></pre>
-<li>下载example包: https://github.com/alibaba/canal/tree/gh-pages/download，解压缩后，直接运行startup.sh脚本</li>
+<li>下载example包: https://github.com/agapple/canal_download/，解压缩后，直接运行startup.sh脚本</li>
 </ol>
 c. 触发数据变更
 d. 在控制台或者logs中查看，可以看到如下信息 ： 
