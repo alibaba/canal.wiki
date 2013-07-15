@@ -35,7 +35,7 @@ See the page for admin deploy guide : [[AdminGuide]]
 
 <h1>相关ppt: </h1>
 
-ADC阿里技术嘉年华分享ppt : <a href="https://docs.google.com/presentation/d/1MkszUPYRDkfVPz9IqOT1LLT5d9tuwde_WC8GZvjaDRg/edit?usp=sharing">ppt</href>  (放在google docs上，可能需要翻墙)
+ADC阿里技术嘉年华分享ppt (放在google docs上，可能需要翻墙): <a href="https://docs.google.com/presentation/d/1MkszUPYRDkfVPz9IqOT1LLT5d9tuwde_WC8GZvjaDRg/edit?usp=sharing">ppt下载</href>  
 
 --------
 <h3>最新更新：canal QQ讨论群已经建立，群号：161559791 ，欢迎加入进行技术讨论。</h3>
