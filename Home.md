@@ -23,13 +23,13 @@ See the page for quick start: [[ClientExample]].
 See the page for admin deploy guide : [[AdminGuide]]
 
 <h1>版本相关: </h1>
-1. 建议版本：1.0.6
+1. 建议版本：1.0.7
 2. 下载发布包：<a href="https://github.com/agapple/canal_download">download</href>
 3. maven依赖 
 <pre name="wiki-code" class="java">&lt;dependency&gt;
     &lt;groupId&gt;com.alibaba.otter&lt;/groupId&gt;
     &lt;artifactId&gt;canal.client&lt;/artifactId&gt;
-    &lt;version&gt;1.0.6&lt;/version&gt;
+    &lt;version&gt;1.0.7&lt;/version&gt;
 &lt;/dependency&gt;</pre>
 4. 详细的issues列表可查看：<a href="http://alibaba.github.io/canal/release.html">ReleaseNotes</href>
 
