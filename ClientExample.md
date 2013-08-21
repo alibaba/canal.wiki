@@ -164,5 +164,5 @@ ID : 4    update=true
 X : 2013-02-05 23:29:46    update=true</pre>
 <p> </p>
 <h2>最后：</h2>
-<p> 如果需要更详细的exmpale例子，请下载canal当前最新源码包，里面有个example工程，谢谢</p>
+<p> 如果需要更详细的exmpale例子，请下载canal当前最新源码包，里面有个example工程，谢谢. <a href="https://github.com/alibaba/canal/tree/master/example">example</a></p>
 </div>
