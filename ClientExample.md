@@ -28,7 +28,7 @@ X : 2013-05-15 16:48:48    update=true</pre>
 <pre name="code" class="java">&lt;dependency&gt;
     &lt;groupId&gt;com.alibaba.otter&lt;/groupId&gt;
     &lt;artifactId&gt;canal.client&lt;/artifactId&gt;
-    &lt;version&gt;1.0.5&lt;/version&gt;
+    &lt;version&gt;1.0.7&lt;/version&gt;
 &lt;/dependency&gt;</pre>
 <p> </p>
 <p>1. 创建mvn标准工程：</p>
@@ -164,9 +164,5 @@ ID : 4    update=true
 X : 2013-02-05 23:29:46    update=true</pre>
 <p> </p>
 <h2>最后：</h2>
-<p>  整个代码在附件中可以下载，如有问题可及时联系。 </p>
+<p> 如果需要更详细的exmpale例子，请下载canal当前最新源码包，里面有个example工程，谢谢</p>
 </div>
-    
-  <div class="attachments">
-<a href="http://dl.iteye.com/topics/download/f49b306c-c185-3cce-abd9-4d76733fc076">canal.sample.tar.gz</a> (2.2 KB)
-  </div>
