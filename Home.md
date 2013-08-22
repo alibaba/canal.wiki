@@ -3,6 +3,7 @@
 <p style="font-size: 14px;">   译意： 水道/管道/沟渠 </p>
 <p style="font-size: 14px;">   语言： 纯java开发</p>
 <p style="font-size: 14px;">   定位： 基于数据库增量日志解析，提供增量数据订阅&amp;消费，目前主要支持了mysql</p>
+<p style="font-size: 14px;">   关键词： mysql binlog parser / real-time / queue&topic </p>
 <p style="font-size: 14px;"> </p>
 <h2>工作原理</h2>
 <p><img width="590" src="http://dl.iteye.com/upload/attachment/0080/3107/c87b67ba-394c-3086-9577-9db05be04c95.jpg" alt="" height="273"></p>
