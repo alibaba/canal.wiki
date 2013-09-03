@@ -24,7 +24,7 @@ See the page for quick start: [[ClientExample]].
 See the page for admin deploy guide : [[AdminGuide]]
 
 <h1>版本相关: </h1>
-1. 建议版本：1.0.7
+1. 建议版本：1.0.9
 2. 下载发布包：<a href="https://github.com/agapple/canal_download">download</href>
 3. maven依赖 
 <pre name="wiki-code" class="java">&lt;dependency&gt;
