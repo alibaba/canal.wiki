@@ -109,11 +109,6 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-03-19 15:03 logs</pre>
 <td>5</td>
 </tr>
 <tr>
-<td>canal.stopInstanceAsPossible</td>
-<td>canal client出现disconnet时，是否需要关闭instance</td>
-<td>true</td>
-</tr>
-<tr>
 <td>canal.instance.global.mode</td>
 <td>全局配置加载方式</td>
 <td>spring</td>
@@ -247,6 +242,21 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-03-19 15:03 logs</pre>
 <td>canal.instance.network.soTimeout</td>
 <td>网络链接参数，SocketOptions.SO_TIMEOUT</td>
 <td>30</td>
+</tr>
+<tr>
+<td>canal.instance.filter.query.dcl</td>
+<td>是否忽略DCL的query语句，比如grant/create user等</td>
+<td>false</td>
+</tr>
+<tr>
+<td>canal.instance.filter.query.dml</td>
+<td>是否忽略DML的query语句，比如insert/update/delete table.(mysql5.6的ROW模式可以包含statement模式的query记录)</td>
+<td>false</td>
+</tr>
+<tr>
+<td>canal.instance.get.ddl.isolation</td>
+<td>ddl语句是否隔离发送，开启隔离可保证每次只返回发送一条ddl数据，不和其他dml语句混合返回.(otter ddl同步使用)</td>
+<td>false</td>
 </tr>
 </table>
 <p> </p>
