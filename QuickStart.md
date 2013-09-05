@@ -43,8 +43,8 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-02-05 21:29 logs</pre>
 ## mysql serverId
 canal.instance.mysql.slaveId = 1234
 
-# position info
-canal.instance.master.address = 127.0.0.1:3306 #改成自己的数据库地址
+# position info，需要改成自己的数据库信息
+canal.instance.master.address = 127.0.0.1:3306 
 canal.instance.master.journal.name = 
 canal.instance.master.position = 
 canal.instance.master.timestamp = 
@@ -54,11 +54,11 @@ canal.instance.master.timestamp =
 #canal.instance.standby.position = 
 #canal.instance.standby.timestamp = 
 
-# username/password
-canal.instance.dbUsername = canal  #改成自己的数据库信息
-canal.instance.dbPassword = canal  #改成自己的数据库信息
-canal.instance.defaultDatabaseName =   #改成自己的数据库信息
-canal.instance.connectionCharset = UTF-8  #改成自己的数据库信息
+# username/password，需要改成自己的数据库信息
+canal.instance.dbUsername = canal  
+canal.instance.dbPassword = canal
+canal.instance.defaultDatabaseName =
+canal.instance.connectionCharset = UTF-8
 
 # table regex
 canal.instance.filter.regex = .*\\..*
