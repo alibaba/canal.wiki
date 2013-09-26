@@ -28,7 +28,7 @@ X : 2013-05-15 16:48:48    update=true</pre>
 <pre name="code" class="java">&lt;dependency&gt;
     &lt;groupId&gt;com.alibaba.otter&lt;/groupId&gt;
     &lt;artifactId&gt;canal.client&lt;/artifactId&gt;
-    &lt;version&gt;1.0.7&lt;/version&gt;
+    &lt;version&gt;1.0.11&lt;/version&gt;
 &lt;/dependency&gt;</pre>
 <p> </p>
 <p>1. 创建mvn标准工程：</p>
