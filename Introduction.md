@@ -68,7 +68,7 @@
 1 row in set (0.00 sec)</pre>
 </li>
 </ul>
-<p>目前canal只能支持row模式的增量订阅(statement只有sql，没有数据，所以无法获取原始的变更日志)</p>
+<p>目前canal支持所有模式的增量订阅(但配合同步时，因为statement只有sql，没有数据，无法获取原始的变更日志，所以一般建议为ROW模式)</p>
 <p> </p>
 <p> </p>
 <h2>EventParser设计</h2>
