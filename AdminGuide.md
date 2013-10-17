@@ -6,7 +6,7 @@
 <p style="font-size: 14px;"> </p>
 <h3>2. mysql要求</h3>
 <p style="font-size: 14px;">   a. 目前canal支持mysql 5.5版本以下，对mysql5.6暂不支持，(mysql4.x版本没有经过严格测试，理论上是可以兼容)</p>
-<p style="font-size: 14px;">   b. canal的原理是基于mysql binlog技术，所以这里一定需要开启mysql的binlog写入功能，并且配置binlog模式为row.</p>
+<p style="font-size: 14px;">   b. canal的原理是基于mysql binlog技术，所以这里一定需要开启mysql的binlog写入功能，建议配置binlog模式为row.(ps. 目前canal已经支持mixed/statement/row模式)</p>
 <pre class="java" name="code">[mysqld]  
 log-bin=mysql-bin #添加这一行就ok  
 binlog-format=ROW #选择row模式  
