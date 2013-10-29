@@ -1,22 +1,4 @@
-<div class="blog_main">
-  <div id="blog_nav">
-    <span><a href="/admin/blogs">返回全部博客列表</a></span>
-  </div>
-  <div class="blog_title">
-
-    <h3>
-            本文为草稿，可在<a href="/admin/blogs/drafts">草稿箱</a>中找到！
-          </h3>
-    <h3>预览文章: Canal Client API<em class="actions"> <a href="/admin/blogs/1965940/edit" title="编辑"><img alt="编辑" src="http://www.iteye.com/images/blog/btn_edit.png?1324994303" /></a> 
-      
-      <a href="/admin/blogs/1965940" onclick="if (confirm('您确定要删除这篇博客吗？')) { var f = document.createElement('form'); f.style.display = 'none'; this.parentNode.appendChild(f); f.method = 'POST'; f.action = this.href;var m = document.createElement('input'); m.setAttribute('type', 'hidden'); m.setAttribute('name', '_method'); m.setAttribute('value', 'delete'); f.appendChild(m);var s = document.createElement('input'); s.setAttribute('type', 'hidden'); s.setAttribute('name', 'authenticity_token'); s.setAttribute('value', 'DgdKdTeX6MmN8v/IyDuKBNH4LNN9/8H+M1470JM2qbk='); f.appendChild(s);f.submit(); };return false;" title="删除"><img alt="删除" src="http://www.iteye.com/images/blog/btn_delete.png?1324994303" /></a></em>
-    </h3>
-    <div class="date"><span class='year'>2013</span><span class='sep_year'>-</span><span class='month'>10</span><span class='sep_month'>-</span><span class='day'>29</span></div>
-    
-    <div class='news_tag'>&nbsp;</div>
-      </div>
-  
-  <div class="blog_content">
+<div class="blog_content">
     <div class="iteye-blog-content-contain">
 <p style="font-size: 14px;"> </p>
 <h1>快速体验</h1>
