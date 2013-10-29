@@ -4,6 +4,7 @@
 * [[QuickStart]]
 * [[ClientExample]]
 * [[AdminGuide]]
+* [[ClientAPI]]
 * [[DevGuide]]
 * [[BinlogChange(Mysql5.6)]]
 * <a href="http://alibaba.github.com/canal/release.html">ReleaseNotes</a>
