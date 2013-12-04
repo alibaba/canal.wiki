@@ -14,9 +14,9 @@ FLUSH PRIVILEGES;</pre>
 <h2>启动步骤：</h2>
 <p>1.  下载canal</p>
 <p>直接下载</p>
-访问：https://github.com/agapple/canal_download/ ，会列出所有历史的发布版本包
-下载方式，比如以1.0.12版本为例子：
-<pre name="code" class="java">wget https://raw.github.com/agapple/canal_download/master/canal.deployer-1.0.12.tar.gz</pre>
+访问：https://github.com/alibaba/canal/releases ，会列出所有历史的发布版本包
+下载方式，比如以1.0.14版本为例子：
+<pre name="code" class="java">wget https://github.com/alibaba/canal/releases/download/canal-1.0.14/canal.deployer-1.0.14.tar.gz</pre>
 <p>or </p>
 <p>自己编译 </p>
 <pre name="code" class="java">git clone git@github.com:alibabatech/canal.git
