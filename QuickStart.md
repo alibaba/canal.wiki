@@ -19,7 +19,7 @@ FLUSH PRIVILEGES;</pre>
 <pre name="code" class="java">wget https://github.com/alibaba/canal/releases/download/canal-1.0.14/canal.deployer-1.0.14.tar.gz</pre>
 <p>or </p>
 <p>自己编译 </p>
-<pre name="code" class="java">git clone git@github.com:alibabatech/canal.git
+<pre name="code" class="java">git clone git@github.com:alibaba/canal.git
 cd canal; 
 mvn clean install -Dmaven.test.skip -Denv=release</pre>
 <p>    编译完成后，会在根目录下产生target/canal.deployer-$version.tar.gz </p>
