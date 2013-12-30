@@ -24,19 +24,26 @@ See the page for quick start: [[ClientExample]].
 See the page for admin deploy guide : [[AdminGuide]]
 
 <h1>版本相关: </h1>
-1. 建议版本：1.0.13
+1. 建议版本：1.0.16
 2. 下载发布包：<a href="https://github.com/alibaba/canal/releases">download</href>
 3. maven依赖 
 <pre name="wiki-code" class="java">&lt;dependency&gt;
     &lt;groupId&gt;com.alibaba.otter&lt;/groupId&gt;
     &lt;artifactId&gt;canal.client&lt;/artifactId&gt;
-    &lt;version&gt;1.0.13&lt;/version&gt;
+    &lt;version&gt;1.0.16&lt;/version&gt;
 &lt;/dependency&gt;</pre>
 4. 详细的issues列表可查看：<a href="http://alibaba.github.io/canal/release.html">ReleaseNotes</href>
 
 <h1>相关ppt: </h1>
 
 ADC阿里技术嘉年华分享ppt (放在google docs上，可能需要翻墙): <a href="https://docs.google.com/presentation/d/1MkszUPYRDkfVPz9IqOT1LLT5d9tuwde_WC8GZvjaDRg/edit?usp=sharing">ppt下载</href>  
+
+<h1>如何参与：</h1>
+
+1. 代码
+提交pull request : <a href="https://help.github.com/articles/using-pull-requests">https://help.github.com/articles/using-pull-requests</a>
+2. 捐助
+canal和otter目前开源版本的开发和技术支持都是业余时间支持，如果产品用着觉的不错，又愿意提供捐赠，请点击：<a href="http://me.alipay.com/canal">http://me.alipay.com/canal</a>
 
 --------
 <h3>最新更新</h3>
