@@ -7,6 +7,6 @@
 * [[ClientAPI]]
 * [[DevGuide]]
 * [[BinlogChange(Mysql5.6)]]
-* [[BinlogChange(Maria5&10)]]
+* [[BinlogChange(MariaDB5&10)]]
 * <a href="http://alibaba.github.com/canal/release.html">ReleaseNotes</a>
 * <a href="https://github.com/alibaba/canal/releases">Download</a>
