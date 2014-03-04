@@ -5,7 +5,7 @@
 <p style="font-size: 14px;">    b.  jdk建议使用1.6.25以上的版本，稳定可靠，目前阿里巴巴使用基本为此版本. </p>
 <p style="font-size: 14px;"> </p>
 <h3>2. mysql要求</h3>
-<p style="font-size: 14px;">   a. 目前canal支持mysql 5.5版本以下，对mysql5.6暂不支持，(mysql4.x版本没有经过严格测试，理论上是可以兼容)</p>
+<p style="font-size: 14px;">   a. 目前canal测试已支持mysql 5.6.10及以下的版本，mariadb 5.5.35和10.0.7(理论上可支持以下版本) </p>
 <p style="font-size: 14px;">   b. canal的原理是基于mysql binlog技术，所以这里一定需要开启mysql的binlog写入功能，建议配置binlog模式为row.(ps. 目前canal已经支持mixed/statement/row模式)</p>
 <pre class="java" name="code">[mysqld]  
 log-bin=mysql-bin #添加这一行就ok  
