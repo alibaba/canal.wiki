@@ -1,5 +1,5 @@
 <h2>几点说明：(mysql初始化)</h2>
-<p>a.  canal的原理是基于mysql binlog技术，所以这里一定需要开启mysql的binlog写入功能，并且配置binlog模式为row. </p>
+<p>a.  canal的原理是基于mysql binlog技术，所以这里一定需要开启mysql的binlog写入功能，建议配置binlog模式为row. </p>
 <pre class="java" name="code">[mysqld]
 log-bin=mysql-bin #添加这一行就ok
 binlog-format=ROW #选择row模式
@@ -15,8 +15,8 @@ FLUSH PRIVILEGES;</pre>
 <p>1.  下载canal</p>
 <p>直接下载</p>
 访问：https://github.com/alibaba/canal/releases ，会列出所有历史的发布版本包
-下载方式，比如以1.0.14版本为例子：
-<pre name="code" class="java">wget https://github.com/alibaba/canal/releases/download/canal-1.0.14/canal.deployer-1.0.14.tar.gz</pre>
+下载方式，比如以1.0.17版本为例子：
+<pre name="code" class="java">wget https://github.com/alibaba/canal/releases/download/canal-1.0.17/canal.deployer-1.0.17.tar.gz</pre>
 <p>or </p>
 <p>自己编译 </p>
 <pre name="code" class="java">git clone git@github.com:alibaba/canal.git
