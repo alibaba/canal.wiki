@@ -356,7 +356,8 @@ mysql 数据解析关注的表，Perl正则表达式.<br>
 2. &nbsp;canal schema下所有表： canal\\..*<br>
 3. &nbsp;canal下的以canal打头的表：canal\\.canal.*<br>
 4. &nbsp;canal schema下的一张表：canal.test1<br>
-5. &nbsp;多个规则组合使用：canal\\..*,mysql.test1,mysql.test2 (逗号分隔)
+5. &nbsp;多个规则组合使用：canal\\..*,mysql.test1,mysql.test2 (逗号分隔)<br>
+<b>注意：此过滤条件只针对row模式的数据有效(ps. mixed/statement因为不解析sql，所以无法准确提取tableName进行过滤)</b>
 </td>
 <td>.*\\..*</td>
 </tr>
