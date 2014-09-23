@@ -160,7 +160,7 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-03-19 15:03 logs</pre>
 </tr>
 <tr>
 <td>canal.zkServers</td>
-<td>canal server链接zookeeper集群的链接信息<br>例子：10.20.144.22:2181,10.20.144.51:2181</td>
+<td>canal server链接zookeeper集群的链接信息<br>例子：127.0.0.1:2181,127.0.0.1:2182</td>
 <td>无</td>
 </tr>
 <tr>
