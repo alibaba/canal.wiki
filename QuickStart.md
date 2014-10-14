@@ -14,7 +14,7 @@ FLUSH PRIVILEGES;</pre>
 <h2>启动步骤：</h2>
 <p>1.  下载canal</p>
 <p>直接下载</p>
-访问：<a href="https://github.com/alibaba/canal/releases">https://github.com/alibaba/canal/releases</a> ，会列出所有历史的发布版本包
+访问：<a href="https://github.com/alibaba/canal/releases" target="_blank">https://github.com/alibaba/canal/releases</a> ，会列出所有历史的发布版本包
 下载方式，比如以1.0.17版本为例子：
 <pre name="code" class="java">wget https://github.com/alibaba/canal/releases/download/canal-1.0.17/canal.deployer-1.0.17.tar.gz</pre>
 <p>or </p>
