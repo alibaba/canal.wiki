@@ -40,7 +40,7 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-03-19 15:03 logs</pre>
 <h3>3. 启动/停止</h3>
 <p style="font-size: 14px;">   linux启动 :   </p>
 <pre class="java" name="code">sh startup.sh </pre>
-<p style="font-size: 14px;">   linux带debug方式启动：(默认使用suspend=y，阻塞等待你remote debug链接成功)</p>
+<p style="font-size: 14px;">   linux带debug方式启动：(默认使用suspend=n，阻塞等待你remote debug链接成功)</p>
 <pre class="java" name="code">sh startup.sh debug 9099</pre>
 <p style="font-size: 14px;">   linux停止：</p>
 <pre class="java" name="code">sh stop.sh</pre>
