@@ -44,7 +44,8 @@ See the page for admin deploy guide : [[AdminGuide]]
 1. 代码
 提交pull request : <a href="https://help.github.com/articles/using-pull-requests">https://help.github.com/articles/using-pull-requests</a>
 2. 捐助
-canal和otter目前开源版本的开发和技术支持都是业余时间支持，如果产品用着觉的不错，又愿意提供捐赠，请点击：<a href="http://me.alipay.com/canal">http://me.alipay.com/canal</a>
+canal和otter目前开源版本的开发和技术支持都是业余时间支持，如果产品用着觉的不错，又愿意提供捐赠，请扫码: 
+![支持canal开源](http://dl2.iteye.com/upload/attachment/0115/1033/5e50dc14-a365-36ac-ae7f-727746bee4d2.png)
 
 --------
 <h3>最新更新</h3>
