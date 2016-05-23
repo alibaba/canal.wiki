@@ -56,7 +56,7 @@
 <ul>
 <li>每次get操作都会在meta中产生一个mark，mark标记会递增，保证运行过程中mark的唯一性</li>
 <li>每次的get操作，都会在上一次的mark操作记录的cursor继续往后取，如果mark不存在，则在last ack cursor继续往后取</li>
-<li>进行ack时，需要按照mark的顺序进行数序ack，不能跳跃ack. ack会删除当前的mark标记，并将对应的mark位置更新为last ack cusor</li>
+<li>进行ack时，需要按照mark的顺序进行数序ack，不能跳跃ack. ack会删除当前的mark标记，并将对应的mark位置更新为last ack cursor</li>
 <li>一旦出现异常情况，客户端可发起rollback情况，重新置位：删除所有的mark, 清理get请求位置，下次请求会从last ack cursor继续往后取</li>
 </ul>
 <p>流式api带来的异步响应模型：<br><img height="352" width="674" alt="" src="http://dl2.iteye.com/upload/attachment/0090/6479/520b1529-6fea-3927-9656-3366a1fa337b.jpg"><br> </p>
