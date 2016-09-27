@@ -63,8 +63,8 @@ public class SimpleCanalClientExample {
             connector.connect();
             connector.subscribe(".*\\..*");
             connector.rollback();
-            int totalEmtryCount = 120;
-            while (emptyCount &lt; totalEmtryCount) {
+            int totalEmptyCount = 120;
+            while (emptyCount &lt; totalEmptyCount) {
                 Message message = connector.getWithoutAck(batchSize); // 获取指定数量的数据
                 long batchId = message.getId();
                 int size = message.getEntries().size();
