@@ -1,5 +1,5 @@
 <h2>几点说明：(mysql初始化)</h2>
-<p>a.  canal的原理是基于mysql binlog技术，所以这里一定需要开启mysql的binlog写入功能，建议配置binlog模式为row. </p>
+<p>a.  canal的原理是基于mysql binlog技术，所以这里一定需要开启mysql的binlog写入功能，建议配置binlog模式为row. </p> **针对阿里云RDS账号默认已经有binlog dump权限,不需要任何权限或者binlog设置**
 <pre class="java" name="code">[mysqld]
 log-bin=mysql-bin #添加这一行就ok
 binlog-format=ROW #选择row模式
@@ -10,7 +10,7 @@ b.  canal的原理是模拟自己为mysql slave，所以这里一定需要做为
 GRANT SELECT, REPLICATION SLAVE, REPLICATION CLIENT ON *.* TO 'canal'@'%';
 -- GRANT ALL PRIVILEGES ON *.* TO 'canal'@'%' ;
 FLUSH PRIVILEGES;</pre>
-<p>针对已有的账户可直接通过grant,<font color="red">针对阿里云RDS账号默认已经有binlog dump权限,不需要任何权限或者binlog设置</font>
+<p>针对已有的账户可直接通过grant
 <h2>启动步骤：</h2>
 <p>1.  下载canal</p>
 <p>直接下载</p>
