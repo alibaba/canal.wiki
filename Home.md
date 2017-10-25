@@ -25,7 +25,9 @@ See the page for admin deploy guide : [[AdminGuide]]
 
 <h1>版本相关: </h1>
 1. 建议版本：1.0.22
+
 2. 下载发布包：<a href="https://github.com/alibaba/canal/releases">download</href>
+
 3. maven依赖 
 <pre name="wiki-code" class="java">&lt;dependency&gt;
     &lt;groupId&gt;com.alibaba.otter&lt;/groupId&gt;
