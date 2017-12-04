@@ -133,6 +133,11 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-03-19 15:03 logs</pre>
 <td>instance级别的配置定义，如有配置，会自动覆盖全局配置定义模式<br>命名规则：canal.instance.{name}.xxx</td>
 <td>无</td>
 </tr>
+<tr>
+<td>canal.instance.tsdb.spring.xml</td>
+<td>v1.0.25版本新增,全局的tsdb配置方式的组件文件</td>
+<td>classpath:spring/tsdb/h2-tsdb.xml <br> (spring目录相对于canal.conf.dir)</td>
+</tr>
 </table>
 <p> </p>
 <p> </p>
@@ -259,6 +264,11 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-03-19 15:03 logs</pre>
 <td>false</td>
 </tr>
 <tr>
+<td>canal.instance.filter.druid.ddl</td>
+<td>v1.0.25版本新增，是否启用druid的DDL parse的过滤，基于sql的完整parser可以解决之前基于正则匹配补全的问题，默认为true</td>
+<td>true</td>
+</tr>
+<tr>
 <td>canal.instance.get.ddl.isolation</td>
 <td>ddl语句是否隔离发送，开启隔离可保证每次只返回发送一条ddl数据，不和其他dml语句混合返回.(otter ddl同步使用)</td>
 <td>false</td>
@@ -360,6 +370,31 @@ mysql 数据解析关注的表，Perl正则表达式.<br>
 <b>注意：此过滤条件只针对row模式的数据有效(ps. mixed/statement因为不解析sql，所以无法准确提取tableName进行过滤)</b>
 </td>
 <td>.*\\..*</td>
+</tr>
+<tr>
+<td>canal.instance.tsdb.enable</td>
+<td>v1.0.25版本新增,是否开启table meta的时间序列版本记录功能</td>
+<td>true</td>
+</tr>
+<tr>
+<td>canal.instance.tsdb.dir</td>
+<td>v1.0.25版本新增,table meta的时间序列版本的本地存储路径，默认为instance目录</td>
+<td>${canal.file.data.dir:../conf}/${canal.instance.destination:}</td>
+</tr>
+<tr>
+<td>canal.instance.tsdb.url</td>
+<td>v1.0.25版本新增,table meta的时间序列版本存储的数据库链接串，比如例子为本地嵌入式数据库</td>
+<td>jdbc:h2:${canal.instance.tsdb.dir}/h2;CACHE_SIZE=1000;MODE=MYSQL;</td>
+</tr>
+<tr>
+<td>canal.instance.tsdb.dbUsername</td>
+<td>v1.0.25版本新增,table meta的时间序列版本存储的数据库链接账号</td>
+<td>canal</td>
+</tr>
+<tr>
+<td>canal.instance.tsdb.dbUsername</td>
+<td>v1.0.25版本新增,table meta的时间序列版本存储的数据库链接密码</td>
+<td>canal</td>
 </tr>
 </table>
 <p> </p>
