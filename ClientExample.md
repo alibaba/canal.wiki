@@ -91,7 +91,7 @@ public class SimpleCanalClientExample {
         }
     }
 
-    private static void printEntry(List&lt;Entry&gt; entrys) {
+    private static void printEntry(List<Entry> entrys) {
         for (Entry entry : entrys) {
             if (entry.getEntryType() == EntryType.TRANSACTIONBEGIN || entry.getEntryType() == EntryType.TRANSACTIONEND) {
                 continue;
