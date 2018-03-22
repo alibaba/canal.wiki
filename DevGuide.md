@@ -102,7 +102,6 @@
 			&lt;/list&gt;
 		&lt;/property&gt;
 	&lt;/bean&gt;
-
 	&lt;bean id="instance" class="com.alibaba.otter.canal.instance.spring.CanalInstanceWithSpring"&gt;
 		&lt;property name="destination" value="${canal.instance.destination}" /&gt;
 		&lt;property name="eventParser"&gt;
