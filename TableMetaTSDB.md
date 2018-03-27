@@ -132,4 +132,4 @@ canal.instance.tsdb.dbPassword=canal
   
 <span data-type="color" style="color:#F5222D;">  有限的福利：canal高级交流微信群，限时加入</span>
 
-![image.png | center | 231x306](https://cdn.yuque.com/lark/2018/png/5565/1522155383447-bb1d1210-fb1c-435d-8ad7-cf287091ef67.png "")
+![image.png | center | 231x306](https://cdn.yuque.com/lark/2018/png/5565/1522155383447-bb1d1210-fb1c-435d-8ad7-cf287091ef67.png)
