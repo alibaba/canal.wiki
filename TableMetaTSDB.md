@@ -1,7 +1,6 @@
-# 时序表结构
+# 时序表结构方案设计
 
 ***
-
 # 背景
 早期的canal版本(<=1.0.24)，在处理表结构的DDL变更时采用了一种简单的策略，在内存里维护了一个当前数据库内表结构的镜像(通过desc table获取)。
 
@@ -61,6 +60,11 @@ ps. 针对复杂的一条update中包含多张表的更新时，大家可以观�
 接口设计:
 ```plain
 public interface TableMetaTSDB {
+
+    /**
+     * 初始化
+     */
+    public boolean init(String destination);
 
     /**
      * 获取当前的表结构
@@ -125,4 +129,7 @@ canal.instance.tsdb.dbPassword=canal
 
 # 最后
   目前canal 1.0.26最新版已经默认开启了时序表结构的能力，just have fun !
+  
+<span data-type="color" style="color:#F5222D;">  有限的福利：canal高级交流微信群，限时加入</span>
 
+![image.png | center | 231x306](https://cdn.yuque.com/lark/2018/png/5565/1522155383447-bb1d1210-fb1c-435d-8ad7-cf287091ef67.png "")
