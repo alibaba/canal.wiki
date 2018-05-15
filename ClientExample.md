@@ -33,6 +33,7 @@ X : 2013-05-15 16:48:48    update=true</pre>
 <p> </p>
 <p>1. 创建mvn标准工程：</p>
 <pre name="code" class="java">mvn archetype:create -DgroupId=com.alibaba.otter -DartifactId=canal.sample</pre>
+<pre name="code" class="java">mvn archetype:generate -DgroupId=com.alibaba.otter -DartifactId=canal.sample</pre>
 <p> </p>
 <p>2.  修改pom.xml，添加依赖</p>
 <p> </p>
