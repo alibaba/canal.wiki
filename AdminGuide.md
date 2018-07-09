@@ -442,7 +442,7 @@ mysql 数据解析关注的表，Perl正则表达式.<br>
 <p>   场景：一般应用在quickstart，或者是出现问题后，进行数据分析的场景，不应该将其应用于生产环境</p>
 <p> </p>
 <p>file-instance.xml介绍：</p>
-<p>   所有的组件(parser , sink )都选择了基于file持久化模式，注意，不支持HA机制. </p>
+<p>   所有的组件(parser , sink , store)都选择了基于file持久化模式，注意，不支持HA机制. </p>
 <p>   特点：支持单机持久化</p>
 <p>   场景：生产环境，无HA需求，简单可用. </p>
 <p> </p>
