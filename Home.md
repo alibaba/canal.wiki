@@ -42,7 +42,7 @@ New Feature: <a href="https://github.com/alibaba/canal/wiki/%E6%97%B6%E5%BA%8F%E
 <h1>相关资料: </h1>
 
 * ADC阿里技术嘉年华分享ppt (放在google docs上，可能需要翻墙): <a href="https://docs.google.com/presentation/d/1MkszUPYRDkfVPz9IqOT1LLT5d9tuwde_WC8GZvjaDRg/edit?usp=sharing">ppt下载</href>  
-* [与阿里巴巴的RocketMQ配合使用](https://github.com/alibaba/RocketMQ)
+* [与阿里巴巴的RocketMQ配合使用](https://github.com/apache/rocketmq)
 
 <h1>如何参与：</h1>
 
