@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Introduction]]
 * [[QuickStart]]
+* [[Docker QuickStart]]
 * [[ClientExample]]
 * [[AdminGuide]]
 * [[ClientAPI]]
