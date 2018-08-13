@@ -11,6 +11,11 @@ GRANT SELECT, REPLICATION SLAVE, REPLICATION CLIENT ON *.* TO 'canal'@'%';
 -- GRANT ALL PRIVILEGES ON *.* TO 'canal'@'%' ;
 FLUSH PRIVILEGES;</pre>
 <p>针对已有的账户可直接通过grant
+
+## 其他场景的使用
+ * 基于canal的docker模式快速启动，参考：[[Docker QuickStart]]
+ * 如何将canal链接aliyun rds，参考：[[Aliyun RDS QuickStart]]
+
 <h2>启动步骤：</h2>
 <p>1.  下载canal</p>
 <p>直接下载</p>
