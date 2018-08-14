@@ -4,6 +4,7 @@
 * [[Introduction]]
 * [[QuickStart]]
 * [[Docker QuickStart]]
+* [[Canal Kafka QuickStart]]
 * [[Aliyun RDS QuickStart]]
 * [[ClientExample]]
 * [[AdminGuide]]
