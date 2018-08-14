@@ -244,13 +244,14 @@ canalDestinations:
 # partition:
 ```
 参数说明
+```
 servers: 对应 kafka的 `ProducerConfig.BOOTSTRAP_SERVERS_CONFIG`
 retries: 对应kafka的`ProducerConfig.RETRIES_CONFIG` 
 batchSize: 对应kafka的`ProducerConfig.BATCH_SIZE_CONFIG` 
 lingerMs: 对应kafka的`ProducerConfig.LINGER_MS_CONFIG` 
 bufferMemory: 对应kafka的`ProducerConfig.BUFFER_MEMORY_CONFIG` 
 filterTransactionEntry: 过滤事务头、尾
-
+```
 ### 5.4 启动
 ```
 cd /usr/local/canal/
