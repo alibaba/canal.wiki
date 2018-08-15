@@ -172,3 +172,7 @@ canal_instance_parser_mode
 canal_instance_store
 ```
 **通过labels展示状态信息。**
+
+
+#### Grafana
+施工准备中
