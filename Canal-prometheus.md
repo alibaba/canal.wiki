@@ -40,7 +40,7 @@ Canal server 性能指标监控基于prometheus的实现。
 
 1. 安装并部署对应平台的prometheus，参见[官方guide](https://prometheus.io/docs/introduction/first_steps/)
 
-2. 配置prometheus.yml，添加canal的job，示例:
+2. 配置prometheus.yml，添加canal的job，示例：
 ```
   - job_name: 'canal'
     static_configs:
