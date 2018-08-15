@@ -174,5 +174,5 @@ canal_instance_store
 **通过labels展示状态信息。**
 
 
-#### Grafana
+### Grafana
 施工准备中
