@@ -1,10 +1,10 @@
-###Canal Prometheus 简介
+#Canal Prometheus 简介
 
 Canal server 性能指标监控基于prometheus的实现。
 
 关于prometheus，参见[官网](https://prometheus.io/)
 
-#### 当前监控的canal相关原始指标列表：
+## 当前监控的canal相关原始指标列表：
 
 |  指标                         | 说明            |  单位  | 精度 |
 | :----                        | :----           | ----: |----: |
@@ -36,7 +36,7 @@ Canal server 性能指标监控基于prometheus的实现。
 详见：[prometheus/client_java](https://github.com/prometheus/client_java)
 
 
-#### Quick start
+## Quick start
 
 1. 安装并部署对应平台的prometheus，参见[官方guide](https://prometheus.io/docs/introduction/first_steps/)
 
@@ -49,7 +49,7 @@ Canal server 性能指标监控基于prometheus的实现。
 
 3. 启动prometheus与canal server
 
-#### Prometheus expression 与相应 use case
+## Prometheus expression 与相应 use case
 _单表达式示例图为prometheus自带展示层工具，最终dashboard效果图请看grafana章节_
 
 * Sink线程空闲比
@@ -174,5 +174,5 @@ canal_instance_store
 **通过labels展示状态信息。**
 
 
-### Grafana
+## Grafana
 施工准备中
