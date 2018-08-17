@@ -274,7 +274,7 @@ sh bin/stop.sh
 ```
 ### 5.7 使用canal.kafka.client 查看kafka topic中的代码样例
 ```
-# // 参考 canal kafka client 中的
+# // 可参考 canal kafka client 中的实现
 com.alibaba.otter.canal.kafka.client.running.CanalKafkaClientExample
 ```
 ### 5.8 参考链接
