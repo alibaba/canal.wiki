@@ -214,6 +214,7 @@ canal.instance.dbPassword = canal
 ```
 # ...
 canal_ip =192.168.1.99
+canal.withoutNetty =**true**
 # zk server地址
 canal.zkServers=192.168.1.110:2181,192.168.1.111:2181,192.168.1.112:2181 
 canal.destinations= example
@@ -273,7 +274,8 @@ sh bin/stop.sh
 ```
 ### 5.7 使用canal.kafka.client 查看kafka topic中的代码样例
 ```
-# // 待补充
+# // 参考 canal kafka client 中的
+com.alibaba.otter.canal.kafka.client.running.CanalKafkaClientExample
 ```
 ### 5.8 参考链接
 ```
