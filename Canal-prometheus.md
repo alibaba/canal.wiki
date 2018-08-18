@@ -34,7 +34,7 @@ Canal server 性能指标监控基于prometheus的实现。
 | :----                        | :----           | :----: |
 |Basic|Canal instance 基本信息。|是|
 |Network bandwith|网络带宽。包含inbound(binlog读取)和outbound(向client输出)|是|
-|Delay|Canal instance 相对于master的延时。|否|
+|[Delay](https://github.com/alibaba/canal/wiki/Canal-prometheus/_edit#delayseconds)|Canal instance 相对于master的延时。|否|
 |[Idle](https://github.com/alibaba/canal/wiki/Canal-prometheus/_edit#idle)|sink线程idle占比；dump线程idle占比(仅parallel mode)。|是|
 |TPS|Canal client instance消费binlog的TPS， 以MySQL binlog events为单位计算。|否|
 |TPS(transaction)|Canal instance 处理binlog的TPS，以MySQL transaction为单位计算。|否|
