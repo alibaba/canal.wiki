@@ -4,6 +4,9 @@ Canal server 性能指标监控基于prometheus的实现。
 
 关于prometheus，参见[官网](https://prometheus.io/)
 
+##### 效果示意图
+![Image text](https://github.com/lcybo/canal/blob/master/images/overview.PNG?raw=true)
+
 ## canal监控相关原始指标列表：
 
 |  指标                         | 说明            |  单位  | 精度 |
