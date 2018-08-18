@@ -191,6 +191,12 @@ canal_instance_store{destination="example"}
 
 3. 启动prometheus与canal server
 
+4. 安装与部署[grafana](http://docs.grafana.org/)，推荐使用新版本(5.2)。
 
-## Grafana
-施工准备中
+5. 启动grafana-server，使用用户admin与密码admin登录http://localhost:3000(默认配置下)。
+
+6. 配置[prometheus datasource](http://docs.grafana.org/features/datasources/prometheus/#adding-the-data-source-to-grafana).
+
+7. 导入模板(canal/conf/metrics/Canal_instances_tmpl.json)，参考[这里](http://docs.grafana.org/reference/export_import/#importing-a-dashboard)。
+
+8. 进入dashboard 'Canal instances', 在'datasource'下拉框中选择刚才配置的prometheus datasource, 然后'destination'下拉框中就可以切换instance了(没出现instances的时候刷新下页面), just enjoy it.
