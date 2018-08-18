@@ -242,7 +242,7 @@ canalDestinations:
     # 一个destination可以对应多个topic
 # topics:
 # - topic: example
-# partition:
+#   partition:
 ```
 参数说明
 ```
