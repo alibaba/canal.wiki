@@ -42,7 +42,7 @@ Canal server 性能指标监控基于prometheus的实现。
 |[Basic](https://github.com/alibaba/canal/wiki/Canal-prometheus#%E7%8A%B6%E6%80%81%E4%BF%A1%E6%81%AF)|Canal instance 基本信息。|是|
 |[Network bandwith](https://github.com/alibaba/canal/wiki/Canal-prometheus#%E7%BD%91%E7%BB%9C%E5%B8%A6%E5%AE%BDkbs)|网络带宽。包含inbound(canal server读取binlog的网络带宽)和outbound(canal server返回给canal client的网络带宽)|是|
 |[Delay](https://github.com/alibaba/canal/wiki/Canal-prometheus#delayseconds)|Canal server与master延时；store 的put, get, ack操作对应的延时。|是|
-|[Blocking](https://github.com/alibaba/canal/wiki/Canal-prometheus#idle)|sink线程blocking占比；dump线程blocking占比(仅parallel mode)。|是|
+|[Blocking](https://github.com/alibaba/canal/wiki/Canal-prometheus#blocking)|sink线程blocking占比；dump线程blocking占比(仅parallel mode)。|是|
 |[TPS(events)](https://github.com/alibaba/canal/wiki/Canal-prometheus#tpsbinlog-events)|Canal instance消费所有binlog事件的TPS， 以MySQL binlog events为单位计算。|否|
 |[TPS(transaction)](https://github.com/alibaba/canal/wiki/Canal-prometheus#tpsmysql-transaction)|Canal instance 处理binlog的TPS，以MySQL transaction为单位计算。|否|
 |[TPS(tableRows)](https://github.com/alibaba/canal/wiki/Canal-prometheus#tpstable-row)|分别对应store的put, get, ack操作针对数据表变更行的TPS|是|
@@ -80,13 +80,21 @@ clamp_max(rate(canal_instance_publish_blocking_time{destination="example"}[2m]),
 ##### Delay(seconds)
 ![Image text](https://raw.githubusercontent.com/lcybo/canal/master/images/delay.PNG)
 ```
-canal_instance_traffic_delay / 1000
+canal_instance_traffic_delay{destination="example"} / 1000
 ```
-**Instance binlog消费延迟，有两个注意点：**
-
-**1. 如果Canal已经消费至最新position，且binlog长时间未更新，delay的resolution受到master_heartbeat_period的影响，目前频率为15秒。**
-
-**2. Limitations: 如果store满了(恰好store中的数据包含最新的position，且MySQL binlog停止更新)，且client暂停消费，那么delay会不断增长。当然，满足这些条件的概率极低。**
+**Server与MySQL master之间的延时。**
+```
+canal_instance_put_delay{destination="example"} / 1000
+```
+**Store put操作时间点的延时。**
+```
+canal_instance_get_delay{destination="example"} / 1000
+```
+**Client get操作时间点的延时。**
+```
+canal_instance_ack_delay{destination="example"} / 1000
+```
+**Client ack操作时间点的延时。**
 ***
 
 ##### 网络带宽(KB/s)
@@ -106,7 +114,7 @@ rate(canal_instance_client_bytes{destination="example"}[2m]) / 1024
 ```
 rate(canal_instance_store_consume_seq{destination="example"}[2m])
 ```
-**Canal instance client消费TPS(以binlog event为单位)，即canal instance最终的整体性能。**
+**Canal instance client消费TPS(以binlog event为单位)。**
 ***
 
 ##### TPS(MySQL transaction)
