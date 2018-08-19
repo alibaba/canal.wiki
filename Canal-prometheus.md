@@ -128,14 +128,17 @@ rate(canal_instance_transactions{destination="example"}[2m])
 ##### TPS(Table row)
 ![Image text](https://github.com/lcybo/canal/blob/master/images/rows.PNG?raw=true)
 ```
-rate(canal_instance_rows_counter{destination="example"}[2m])
+rate(canal_instance_put_rows{destination="example"}[2m])
 ```
-**Canal instance接受binlog中，数据库表变更行数的TPS.**
+**对应store put操作的tableRows TPS.**
 ```
-rate(canal_instance_row_events{destination="example"}[2m])
+rate(canal_instance_get_rows{destination="example"}[2m])
 ```
-**Canal instance接受binlog中，rowData类型events的TPS.**
-**批量DML的场景下，rowData会包含多个table rows, tableRows指标会显著高于rowDatas.**
+**对应client get操作的tableRows TPS.**
+```
+rate(canal_instance_ack_rows{destination="example"}[2m])
+```
+**对应client ack操作的tableRows TPS.**
 ***
 
 ##### Client requests
@@ -155,15 +158,15 @@ rate(canal_instance_client_empty_batches{destination="example"}[2m])
 ```
 rate(canal_instance_client_packets{destination="example", packetType="GET"}[2m])
 ```
-**作为empty rate的参照。**
+**nonempty, 作为empty rate的参照。**
 ***
 
-##### Client latency
+##### Response time
 ![Image text](https://github.com/lcybo/canal/blob/master/images/latency.PNG?raw=true)
 ```
 canal_instance_client_request_latency_bucket{destination="example"}
 ```
-**Histogram, client请求响应情况统计。关于[histogram](https://prometheus.io/docs/concepts/metric_types/#histogram).**
+**Histogram, client请求响应时间统计。关于[histogram](https://prometheus.io/docs/concepts/metric_types/#histogram).**
 ***
 
 ##### Event store占用
