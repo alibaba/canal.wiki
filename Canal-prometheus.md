@@ -13,8 +13,6 @@ Canal server 性能指标监控基于prometheus的实现。
 | :----                        | :----           | ----: |----: |
 |canal_instance_traffic_delay |instance延迟    | ms  |  ms |
 |canal_instance_transactions |instance接收transactions计数|-|-|
-|canal_instance_row_events |instance接收DML的binlog类型events计数|-|-|
-|canal_instance_rows_counter |instance接收DML binlog中对应的变更行数计数(一个DML binlog event会包含1条或者多条变更行, 特别针对批量insert操作等)|-|-|
 |canal_instance |instance基本信息|-|-|
 |canal_instance_subscriptions |instance订阅数量|-|-|
 |canal_instance_publish_blocking_time |instance dump线程提交到异步解析队列过程中的阻塞时间(仅parallel解析模式)|ms|ns|
@@ -31,6 +29,12 @@ Canal server 性能指标监控基于prometheus的实现。
 |canal_instance_store |instance store基本信息|-|-|
 |canal_instance_store_produce_mem |instance store接收到的所有events占用内存总量|byte|-|
 |canal_instance_store_consume_mem |instance store成功消费的所有events占用内存总量|byte|-|
+|canal_instance_put_rows|store put操作完成的table rows|-|-|
+|canal_instance_get_rows|client get请求返回的table rows|-|-|
+|canal_instance_ack_rows|client ack操作释放的table rows|-|-|
+|canal_instance_put_delay|store put操作events的延时|-|-|
+|canal_instance_get_delay|client get请求返回events的延时|-|-|
+|canal_instance_ack_delay|client ack操作释放events的延时|-|-|
 
 ## 监控展示指标
 |  指标                         | 简述            |多指标|
