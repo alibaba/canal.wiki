@@ -11,7 +11,6 @@ Canal server 性能指标监控基于prometheus的实现。
 
 |  指标                         | 说明            |  单位  | 精度 |
 | :----                        | :----           | ----: |----: |
-|canal_instance_traffic_delay |instance延迟    | ms  |  ms |
 |canal_instance_transactions |instance接收transactions计数|-|-|
 |canal_instance |instance基本信息|-|-|
 |canal_instance_subscriptions |instance订阅数量|-|-|
@@ -32,9 +31,10 @@ Canal server 性能指标监控基于prometheus的实现。
 |canal_instance_put_rows|store put操作完成的table rows|-|-|
 |canal_instance_get_rows|client get请求返回的table rows|-|-|
 |canal_instance_ack_rows|client ack操作释放的table rows|-|-|
-|canal_instance_put_delay|store put操作events的延时|-|-|
-|canal_instance_get_delay|client get请求返回events的延时|-|-|
-|canal_instance_ack_delay|client ack操作释放events的延时|-|-|
+|canal_instance_traffic_delay |server与MySQL master的延时|ms|ms|
+|canal_instance_put_delay|store put操作events的延时|ms|ms|
+|canal_instance_get_delay|client get请求返回events的延时|ms|ms|
+|canal_instance_ack_delay|client ack操作释放events的延时|ms|ms|
 
 ## 监控展示指标
 |  指标                         | 简述            |多指标|
