@@ -47,7 +47,7 @@ Canal server 性能指标监控基于prometheus的实现。
 |[TPS(transaction)](https://github.com/alibaba/canal/wiki/Canal-prometheus#tpsmysql-transaction)|Canal instance 处理binlog的TPS，以MySQL transaction为单位计算。|否|
 |[TPS(tableRows)](https://github.com/alibaba/canal/wiki/Canal-prometheus#tpstable-row)|分别对应store的put, get, ack操作针对数据表变更行的TPS|是|
 |[Client requests](https://github.com/alibaba/canal/wiki/Canal-prometheus#client-requests)|Canal client请求server的请求数统计，结果按请求类型分类(比如get/ack/sub/rollback等)。|否|
-|[Response time](https://github.com/alibaba/canal/wiki/Canal-prometheus#client-latency)|Canal client请求server的响应时间统计。|否|
+|[Response time](https://github.com/alibaba/canal/wiki/Canal-prometheus#response-time)|Canal client请求server的响应时间统计。|否|
 |[Empty packets](https://github.com/alibaba/canal/wiki/Canal-prometheus#empty-packets)|Canal client请求server返回空结果的统计。|是|
 |[Store remain events](https://github.com/alibaba/canal/wiki/Canal-prometheus#event-store%E5%8D%A0%E7%94%A8)|Canal instance ringbuffer中堆积的events数量。|否|
 |[Store remain mem](https://github.com/alibaba/canal/wiki/Canal-prometheus#event-store-memory%E5%8D%A0%E7%94%A8kb-%E4%BB%85memory-mode)|Canal instance ringbuffer中堆积的events内存使用量。|否|
