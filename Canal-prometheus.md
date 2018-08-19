@@ -43,7 +43,6 @@ Canal server 性能指标监控基于prometheus的实现。
 |[Network bandwith](https://github.com/alibaba/canal/wiki/Canal-prometheus#%E7%BD%91%E7%BB%9C%E5%B8%A6%E5%AE%BDkbs)|网络带宽。包含inbound(canal server读取binlog的网络带宽)和outbound(canal server返回给canal client的网络带宽)|是|
 |[Delay](https://github.com/alibaba/canal/wiki/Canal-prometheus#delayseconds)|Canal server与master延时；store 的put, get, ack操作对应的延时。|是|
 |[Blocking](https://github.com/alibaba/canal/wiki/Canal-prometheus#blocking)|sink线程blocking占比；dump线程blocking占比(仅parallel mode)。|是|
-|[TPS(events)](https://github.com/alibaba/canal/wiki/Canal-prometheus#tpsbinlog-events)|Canal instance消费所有binlog事件的TPS， 以MySQL binlog events为单位计算。|否|
 |[TPS(transaction)](https://github.com/alibaba/canal/wiki/Canal-prometheus#tpsmysql-transaction)|Canal instance 处理binlog的TPS，以MySQL transaction为单位计算。|否|
 |[TPS(tableRows)](https://github.com/alibaba/canal/wiki/Canal-prometheus#tpstable-row)|分别对应store的put, get, ack操作针对数据表变更行的TPS|是|
 |[Client requests](https://github.com/alibaba/canal/wiki/Canal-prometheus#client-requests)|Canal client请求server的请求数统计，结果按请求类型分类(比如get/ack/sub/rollback等)。|否|
@@ -107,14 +106,6 @@ rate(canal_instance_received_binlog_bytes{destination="example"}[2m]) / 1024
 rate(canal_instance_client_bytes{destination="example"}[2m]) / 1024
 ```
 **向Instance client发送格式化binlog所占用的带宽。MySQL低负载时，client get所返回的空包同样会占用不少的带宽。**
-***
-
-##### TPS(Binlog events)
-![Image text](https://github.com/lcybo/canal/blob/master/images/TPS.PNG?raw=true)
-```
-rate(canal_instance_store_consume_seq{destination="example"}[2m])
-```
-**Canal instance client消费TPS(以binlog event为单位)。**
 ***
 
 ##### TPS(MySQL transaction)
