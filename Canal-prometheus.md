@@ -41,8 +41,8 @@ Canal server 性能指标监控基于prometheus的实现。
 | :----                        | :----           | :----: |
 |[Basic](https://github.com/alibaba/canal/wiki/Canal-prometheus#%E7%8A%B6%E6%80%81%E4%BF%A1%E6%81%AF)|Canal instance 基本信息。|是|
 |[Network bandwith](https://github.com/alibaba/canal/wiki/Canal-prometheus#%E7%BD%91%E7%BB%9C%E5%B8%A6%E5%AE%BDkbs)|网络带宽。包含inbound(canal server读取binlog的网络带宽)和outbound(canal server返回给canal client的网络带宽)|是|
-|[Delay](https://github.com/alibaba/canal/wiki/Canal-prometheus#delayseconds)|Canal instance接受到binlog的对应延迟时间。|否|
-|[Idle](https://github.com/alibaba/canal/wiki/Canal-prometheus#idle)|sink线程idle占比；dump线程idle占比(仅parallel mode)。|是|
+|[Delay](https://github.com/alibaba/canal/wiki/Canal-prometheus#delayseconds)|Canal server与master延时；store 的put, get, ack操作对应的延时。|是|
+|[Blocking](https://github.com/alibaba/canal/wiki/Canal-prometheus#idle)|sink线程blocking占比；dump线程blocking占比(仅parallel mode)。|是|
 |[TPS](https://github.com/alibaba/canal/wiki/Canal-prometheus#tpsbinlog-events)|Canal instance消费所有binlog事件的TPS， 以MySQL binlog events为单位计算。|否|
 |[TPS(transaction)](https://github.com/alibaba/canal/wiki/Canal-prometheus#tpsmysql-transaction)|Canal instance 处理binlog的TPS，以MySQL transaction为单位计算。|否|
 |[TPS(rowData vs tableRows)](https://github.com/alibaba/canal/wiki/Canal-prometheus#tpstable-row)|Canal instance处理DML类型的binlog的TPS，以MySQL DML events为单位计算。<br> (row data：对应DML binlog事件的计数统计, table rows：对应DML变更行的计数统计, 一个DML binlog事件会包含1条或者多条变更行, 针对DML批量操作)。|是|
