@@ -51,7 +51,7 @@ Canal server 性能指标监控基于prometheus的实现。
 |[Empty packets](https://github.com/alibaba/canal/wiki/Canal-prometheus#empty-packets)|Canal client请求server返回空结果的统计。|是|
 |[Store remain events](https://github.com/alibaba/canal/wiki/Canal-prometheus#event-store%E5%8D%A0%E7%94%A8)|Canal instance ringbuffer中堆积的events数量。|否|
 |[Store remain mem](https://github.com/alibaba/canal/wiki/Canal-prometheus#event-store-memory%E5%8D%A0%E7%94%A8kb-%E4%BB%85memory-mode)|Canal instance ringbuffer中堆积的events内存使用量。|否|
-|[Client QPS]|是|
+|[Client QPS]|client发送请求的QPS，按GET与CLIENTACK分类统计|是|
 
 ## JVM 相关信息
 > The Java client includes collectors for garbage collection, memory pools, JMX, classloading, and thread counts. These can be added individually or just use the DefaultExports to conveniently register them.
@@ -172,6 +172,18 @@ canal_instance_store_produce_seq{destination="example"} - canal_instance_store_c
 (canal_instance_store_produce_mem{destination="example"} - canal_instance_store_consume_mem{destination="example"}) / 1024
 ```
 **Event store内未ack的events所占用内存大小，实时性受scrape_interval影响。**
+***
+
+##### Client QPS
+![Image text](https://github.com/lcybo/canal/blob/master/images/QPS.PNG?raw=true)
+```
+rate(canal_instance_client_packets{destination=~"$destination",packetType="GET"}[2m])
+```
+GET类型QPS.
+```
+rate(canal_instance_client_packets{destination=~"$destination",packetType="CLIENTACK"}[2m])
+```
+CLIENTACK类型QPS.
 ***
 
 ##### 状态信息
