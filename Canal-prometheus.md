@@ -51,7 +51,7 @@ Canal server 性能指标监控基于prometheus的实现。
 |[Empty packets](https://github.com/alibaba/canal/wiki/Canal-prometheus#empty-packets)|Canal client请求server返回空结果的统计。|是|
 |[Store remain events](https://github.com/alibaba/canal/wiki/Canal-prometheus#event-store%E5%8D%A0%E7%94%A8)|Canal instance ringbuffer中堆积的events数量。|否|
 |[Store remain mem](https://github.com/alibaba/canal/wiki/Canal-prometheus#event-store-memory%E5%8D%A0%E7%94%A8kb-%E4%BB%85memory-mode)|Canal instance ringbuffer中堆积的events内存使用量。|否|
-|[Client QPS]|client发送请求的QPS，按GET与CLIENTACK分类统计|是|
+|[Client QPS](https://github.com/alibaba/canal/wiki/Canal-prometheus#client-qps)|client发送请求的QPS，按GET与CLIENTACK分类统计|是|
 
 ## JVM 相关信息
 > The Java client includes collectors for garbage collection, memory pools, JMX, classloading, and thread counts. These can be added individually or just use the DefaultExports to conveniently register them.
@@ -61,16 +61,16 @@ Canal server 性能指标监控基于prometheus的实现。
 
 ## 监控指标详述与应用场景
 
-##### Idle
+##### Blocking
 ![Image text](https://raw.githubusercontent.com/lcybo/canal/master/images/idle.PNG)
 ```
 clamp_max(rate(canal_instance_sink_blocking_time{destination="example"}[2m]), 1000) / 10
 ```
-**sink线程idle时间片比例(向store中put events时)。若idle占比很高，则store总体上处于满的状态，client的consume速度低于server的produce速度**
+**sink线程blocking时间片比例(向store中put events时)。若idle占比很高，则store总体上处于满的状态，client的consume速度低于server的produce速度**
 ```
 clamp_max(rate(canal_instance_publish_blocking_time{destination="example"}[2m]), 1000) / 10
 ```
-**dump线程idle时间片比例(仅parallel mode, dump线程向disruptor发布event时)。若idle占比较高：**
+**dump线程blocking时间片比例(仅parallel mode, dump线程向disruptor发布event时)。若idle占比较高：**
 
 **1. Sinking idle ratio也很高，则瓶颈是因为client的consume速度相对较慢。**
 
@@ -177,11 +177,11 @@ canal_instance_store_produce_seq{destination="example"} - canal_instance_store_c
 ##### Client QPS
 ![Image text](https://github.com/lcybo/canal/blob/master/images/QPS.PNG?raw=true)
 ```
-rate(canal_instance_client_packets{destination=~"$destination",packetType="GET"}[2m])
+rate(canal_instance_client_packets{destination="example",packetType="GET"}[2m])
 ```
 GET类型QPS.
 ```
-rate(canal_instance_client_packets{destination=~"$destination",packetType="CLIENTACK"}[2m])
+rate(canal_instance_client_packets{destination="example",packetType="CLIENTACK"}[2m])
 ```
 CLIENTACK类型QPS.
 ***
