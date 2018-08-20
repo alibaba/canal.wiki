@@ -216,6 +216,6 @@ canal_instance_store{destination="example"}
 
 6. 配置[prometheus datasource](http://docs.grafana.org/features/datasources/prometheus/#adding-the-data-source-to-grafana).
 
-7. 导入模板(canal/conf/metrics/Canal_instances_tmpl.json)，参考[这里](http://docs.grafana.org/reference/export_import/#importing-a-dashboard)。
+7. 导入模板([canal/conf/metrics/Canal_instances_tmpl.json](https://raw.githubusercontent.com/alibaba/canal/master/deployer/src/main/resources/metrics/Canal_instances_tmpl.json))，参考[这里](http://docs.grafana.org/reference/export_import/#importing-a-dashboard)。
 
 8. 进入dashboard 'Canal instances', 在'datasource'下拉框中选择刚才配置的prometheus datasource, 然后'destination'下拉框中就可以切换instance了(如果没出现instances列表就刷新下页面), just enjoy it.
