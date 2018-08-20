@@ -1,4 +1,4 @@
-# Canal Prometheus 简介
+# Prometheus监控
 
 Canal server 性能指标监控基于prometheus的实现。
 
