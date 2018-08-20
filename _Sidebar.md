@@ -6,7 +6,7 @@
   * [[Docker QuickStart]]
   * [[Canal Kafka QuickStart]]
   * [[Aliyun RDS QuickStart]]
-  * [[Canal Prometheus QuickStart]]
+  * [[Prometheus QuickStart]]
 * [[AdminGuide]]
 * [[ClientExample]]
 * [[ClientAPI]]
