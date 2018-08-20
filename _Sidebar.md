@@ -1,6 +1,6 @@
 <h3>目录</h3>
 
-* [[主页]]
+* [[Home]]
 * [[Introduction]]
 * [[QuickStart]]
   * [[Docker QuickStart]]
