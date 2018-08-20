@@ -10,11 +10,11 @@
  * [[Canal prometheus]]
 * [[ClientExample]]
 * [[ClientAPI]]
-* [[DevGuide]]
-  * [[BinlogChange(Mysql5.6)]]
-  * [[BinlogChange(MariaDB)]]
-  * [[TableMetaTSDB]]
 * [[Performance]]
+* [[DevGuide]]
+* [[BinlogChange(Mysql5.6)]]
+* [[BinlogChange(MariaDB)]]
+* [[TableMetaTSDB]]
 * <a href="http://alibaba.github.com/canal/release.html">ReleaseNotes</a>
 * <a href="https://github.com/alibaba/canal/releases">Download</a>
 * [[FAQ]]
