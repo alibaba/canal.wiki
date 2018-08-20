@@ -41,7 +41,7 @@ example:
          -e canal.instance.connectionCharset=UTF-8 \
          -e canal.instance.tsdb.enable=true \
          -e canal.instance.gtidon=false \
-         -e canal.instance.filter.regex=.*\..* 
+         -e canal.instance.filter.regex=.*\\..* 
 ```
 
 
