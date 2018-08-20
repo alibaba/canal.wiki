@@ -16,8 +16,13 @@ Dockerfile文件：[https://github.com/alibaba/canal/blob/master/docker/Dockerfi
 # 获取Docker
 
 ## 远程拉取
+
+1. 访问docker hub获取最新的版本
+访问：https://hub.docker.com/r/canal/canal-server/tags/
+
+2. 下载对应的版本，比如最新版为1.1.0
 ```plain
-docker pull canal/canal-server
+docker pull canal/canal-server:v1.1.0
 ```
 
 ## 本地编译
