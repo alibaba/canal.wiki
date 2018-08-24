@@ -217,7 +217,7 @@ canal.ip=
 canal.withoutNetty = true
 canal.serverMode = kafka
 # zk server地址
-canal.zkServers= 
+canal.zkServers= 192.168.1.110:2181
 canal.destinations= example
 # ...
 canal.instance.global.spring.xml = classpath:spring/default-instance.xml
