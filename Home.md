@@ -27,7 +27,7 @@ See the page for admin deploy guide : [[AdminGuide]]
 New Feature: <a href="https://github.com/alibaba/canal/wiki/%E6%97%B6%E5%BA%8F%E8%A1%A8%E7%BB%93%E6%9E%84%E6%96%B9%E6%A1%88">TableMetaTSDB</a>
 
 <h1>版本相关: </h1>
-1. 建议版本：1.0.22
+1. 建议版本：1.1.0
 
 2. 下载发布包：<a href="https://github.com/alibaba/canal/releases">download</href>
 
@@ -35,7 +35,7 @@ New Feature: <a href="https://github.com/alibaba/canal/wiki/%E6%97%B6%E5%BA%8F%E
 <pre name="wiki-code" class="java">&lt;dependency&gt;
     &lt;groupId&gt;com.alibaba.otter&lt;/groupId&gt;
     &lt;artifactId&gt;canal.client&lt;/artifactId&gt;
-    &lt;version&gt;1.0.25&lt;/version&gt;
+    &lt;version&gt;1.1.0&lt;/version&gt;
 &lt;/dependency&gt;</pre>
 4. 详细的issues列表可查看：<a href="http://alibaba.github.io/canal/release.html">ReleaseNotes</href>
 
