@@ -11,6 +11,15 @@
 log-bin=mysql-bin #添加这一行就ok  
 binlog-format=ROW #选择row模式  
 server_id=1 #配置mysql replaction需要定义，不能和canal的slaveId重复  </pre>
+
+```
+Ubuntu16.04 && MySQL5.6
+[mysqld]
+log_bin=mysql-bin #添加这一行就ok  
+binlog_format=ROW #选择row模式 
+server-id=1 #配置mysql replaction需要定义，不能和canal的slaveId重复
+```
+
 <div class="iteye-blog-content-contain" style="font-size: 14px;">&nbsp; &nbsp;c. &nbsp;canal的原理是模拟自己为mysql slave，所以这里一定需要做为mysql slave的相关权限&nbsp;<br />
 <pre name="code" class="java">CREATE USER canal IDENTIFIED BY 'canal';    
 GRANT SELECT, REPLICATION SLAVE, REPLICATION CLIENT ON *.* TO 'canal'@'%';  
