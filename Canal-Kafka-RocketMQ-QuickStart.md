@@ -1,0 +1,127 @@
+##  环境版本
+* 操作系统：CentOS release 6.6 (Final)
+* java版本: jdk1.8
+* canal 版本: 请下载最新的安装包，本文以当前v1.1.1 的canal.deployer-1.1.1.tar.gz为例
+* MySQL版本 ：5.7.18
+* 注意 ： 关闭所有机器的防火墙，同时注意启动可以相互telnet ip 端口 
+
+##  一、 安装zookeeper
+参考：[Zookeeper QuickStart](https://github.com/alibaba/canal/wiki/Zookeeper-QuickStart)
+
+## 二、安装MQ
+
+* Kafka安装参考：[Kafka QuickStart](https://github.com/alibaba/canal/wiki/Kafka-QuickStart)
+* RocketMQ安装参考：待补充
+
+## 三、 安装canal.server
+
+### 3.1 下载压缩包
+
+到官网地址([release](https://github.com/alibaba/canal/releases))下载最新压缩包,请下载 canal.deployer-`latest`.tar.gz
+
+### 3.2 将canal.deployer 复制到固定目录并解压
+
+```
+mkdir -p /usr/local/canal
+cp   canal.deployer-1.1.1.tar.gz   /usr/local/canal
+tar -zxvf canal.deployer-1.1.1.tar.gz 
+```
+
+### 3.3 配置修改参数
+
+#### a. 修改instance 配置文件 `vi conf/example/instance.properties`
+
+```
+#  按需修改成自己的数据库信息
+#################################################
+...
+canal.instance.master.address=192.168.1.20:3306
+# username/password,数据库的用户名和密码
+...
+canal.instance.dbUsername = canal
+canal.instance.dbPassword = canal
+...
+#################################################
+
+```
+对应ip 地址的MySQL 数据库需进行相关初始化与设置, 可参考 [Canal QuickStart](https://github.com/alibaba/canal/wiki/QuickStart)
+
+
+#### b. 修改canal 配置文件`vi /usr/local/canal/conf/canal.properties ` 
+```
+# ...
+canal.ip=
+canal.withoutNetty = true
+# tcp, kafka, RocketMQ
+canal.serverMode = kafka
+# zk server地址
+canal.zkServers= 192.168.1.110:2181
+canal.destinations= example
+# ...
+canal.instance.global.spring.xml = classpath:spring/default-instance.xml
+```
+详细参数可参考[Canal AdminGuide](https://github.com/alibaba/canal/wiki/AdminGuide)
+
+#### c. 修改mq配置文件`vi /usr/local/canal/conf/mq.yml` 
+
+```
+#kafka 集群用,进行分隔: 192.168.1.117:9092,192.168.1.118:9092,192.168.1.119:9092 
+servers: 192.168.1.117:9092
+retries: 0
+batchSize: 16384
+lingerMs: 1
+bufferMemory: 33554432
+
+# Canal的batch size, 默认50K, 由于kafka最大消息体限制请勿超过1M(900K以下)
+canalBatchSize: 50
+# Canal get数据的超时时间, 单位: 毫秒, 空为不限超时
+canalGetTimeout: 100
+flatMessage: true
+
+canalDestinations:
+  - canalDestination: example
+    topic: example
+    partition: 1
+#  #对应topic分区数量
+#  partitionsNum: 3
+#  partitionHash:
+#    #库名.表名: 唯一主键
+#    mytest.person: id
+```
+参数说明
+```
+servers: 对应 kafka的 `ProducerConfig.BOOTSTRAP_SERVERS_CONFIG`
+retries: 对应kafka的`ProducerConfig.RETRIES_CONFIG` 
+batchSize: 对应kafka的`ProducerConfig.BATCH_SIZE_CONFIG` 
+lingerMs: 对应kafka的`ProducerConfig.LINGER_MS_CONFIG` 
+bufferMemory: 对应kafka的`ProducerConfig.BUFFER_MEMORY_CONFIG` 
+filterTransactionEntry: 过滤事务头、尾
+```
+### 3.4 启动
+```
+cd /usr/local/canal/
+sh bin/startup.sh
+```
+### 3.5 查看日志
+a.查看 logs/canal/canal.log 
+```
+vi logs/canal/canal.log
+```
+b. 查看instance的日志：
+```
+vi logs/example/example.log
+```
+### 3.6 关闭
+```
+cd /usr/local/canal/
+sh bin/stop.sh
+```
+### 3.7 使用canal.client 查看kafka topic中的代码样例
+```
+# // 可参考 canal kafka client 中的实现
+com.alibaba.otter.canal.client.running.kafka.CanalKafkaClientExample
+
+```
+## 参考链接
+[Canal QuickStart](https://github.com/alibaba/canal/wiki/QuickStart)
+[Canal AdminGuide](https://github.com/alibaba/canal/wiki/AdminGuide)
