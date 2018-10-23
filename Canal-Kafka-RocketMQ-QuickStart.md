@@ -1,3 +1,8 @@
+## 基本说明
+canal 1.1.1版本之后, 默认支持将canal server接收到的binlog数据直接投递到MQ, 目前默认支持的MQ系统有:
+* kafka: [https://github.com/apache/kafka](https://github.com/apache/kafka)
+* RocketMQ : [https://github.com/apache/rocketmq](https://github.com/apache/rocketmq)
+
 ##  环境版本
 * 操作系统：CentOS release 6.6 (Final)
 * java版本: jdk1.8
