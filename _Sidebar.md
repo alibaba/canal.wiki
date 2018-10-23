@@ -4,7 +4,7 @@
 * [[Introduction]]
 * [[QuickStart]]
   * [[Docker QuickStart]]
-  * [[Canal Kafka QuickStart]]
+  * [[Canal Kafka/RocketMQ QuickStart]]
   * [[Aliyun RDS QuickStart]]
   * [[Prometheus QuickStart]]
 * [[AdminGuide]]
