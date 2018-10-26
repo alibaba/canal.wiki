@@ -11,6 +11,7 @@
 * Client Guide
   * [[ClientExample]]
   * [[ClientAPI]]
+  * [[ClientAdapter]]
 * [[AdminGuide]]
 * [[Performance]]
 * [[DevGuide]]
