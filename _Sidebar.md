@@ -2,14 +2,16 @@
 
 * [[Home]]
 * [[Introduction]]
-* [[QuickStart]]
+* Quick Start
+  * [[QuickStart]]
   * [[Docker QuickStart]]
   * [[Canal Kafka/RocketMQ QuickStart]]
   * [[Aliyun RDS QuickStart]]
   * [[Prometheus QuickStart]]
+* Client Guide
+  * [[ClientExample]]
+  * [[ClientAPI]]
 * [[AdminGuide]]
-* [[ClientExample]]
-* [[ClientAPI]]
 * [[Performance]]
 * [[DevGuide]]
 * [[BinlogChange(Mysql5.6)]]
