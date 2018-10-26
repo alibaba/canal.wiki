@@ -15,7 +15,7 @@ FLUSH PRIVILEGES;</pre>
 ## 其他场景的使用
  * 基于canal的docker模式快速启动，参考：[[Docker QuickStart]]
  * 如何将canal链接aliyun rds，参考：[[Aliyun RDS QuickStart]]
- * 如果将canal消息直接投递给kafka，参考：[[Canal Kafka QuickStart]]
+ * 如果将canal消息直接投递给kafka/RocketMQ，参考：[[Canal-Kafka-RocketMQ-QuickStart]] 
 
 <h2>启动步骤：</h2>
 <p>1.  下载canal</p>
