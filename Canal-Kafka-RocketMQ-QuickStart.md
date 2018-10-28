@@ -54,7 +54,6 @@ canal.instance.dbPassword = canal
 #### b. 修改canal 配置文件`vi /usr/local/canal/conf/canal.properties ` 
 ```
 # ...
-canal.withoutNetty = true
 # 可选项: tcp(默认), kafka, RocketMQ
 canal.serverMode = kafka
 # ...
