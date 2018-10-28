@@ -93,14 +93,17 @@ canalDestinations:
 #    #库名.表名: 唯一主键
 #    mytest.person: id
 ```
-参数说明
-```
-servers: 对应 kafka的 `ProducerConfig.BOOTSTRAP_SERVERS_CONFIG`
-retries: 对应kafka的`ProducerConfig.RETRIES_CONFIG` 
-batchSize: 对应kafka的`ProducerConfig.BATCH_SIZE_CONFIG` 
-lingerMs: 对应kafka的`ProducerConfig.LINGER_MS_CONFIG` 
-bufferMemory: 对应kafka的`ProducerConfig.BUFFER_MEMORY_CONFIG` 
-```
+
+## mq.yml参数说明
+
+| 参数名 | 参数说明 | 默认值 |
+|-------|-----------|-------|
+| servers | 对应 kafka的 `ProducerConfig.BOOTSTRAP_SERVERS_CONFIG` | |
+| retries | 对应kafka的`ProducerConfig.RETRIES_CONFIG` | |
+| batchSize | 对应kafka的`ProducerConfig.BATCH_SIZE_CONFIG` | |
+| lingerMs | 对应kafka的`ProducerConfig.LINGER_MS_CONFIG` | |
+| bufferMemory | 对应kafka的`ProducerConfig.BUFFER_MEMORY_CONFIG` | |
+
 ### 3.4 启动
 ```
 cd /usr/local/canal/
