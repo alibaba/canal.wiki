@@ -99,8 +99,7 @@ canalDestinations:
 | producerGroup | kafa无意义 <br> rocketMQ为ProducerGroup名 | Canal-Producer | 
 | canalBatchSize | 获取canal数据的批次大小 | 50 |
 | canalGetTimeout | 获取canal数据的超时时间 | 100 |
-| flatMessage | 是否为json格式 <br> 如果设置为false,对应MQ收到的消息为protobuf格式<br>需要通过CanalMessageDeserializer进行解码 | 
-true | 
+| flatMessage | 是否为json格式 <br> 如果设置为false,对应MQ收到的消息为protobuf格式<br>需要通过CanalMessageDeserializer进行解码 | true | 
 | CanalDestinations | 通道定义，父级目录 | -- | 
 | CanalDestination | 通道名称 | 无 | 
 | topic | mq里的topic名 | 无 | 
