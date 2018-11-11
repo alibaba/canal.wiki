@@ -7,8 +7,8 @@ server_id=1 #配置mysql replaction需要定义，不能和canal的slaveId重复
 b.  canal的原理是模拟自己为mysql slave，所以这里一定需要做为mysql slave的相关权限.</div>
 <div class="iteye-blog-content-contain">
 <pre class="java" name="code">CREATE USER canal IDENTIFIED BY 'canal';  
-GRANT SELECT, REPLICATION SLAVE, REPLICATION CLIENT ON *.* TO 'canal'@'%';
--- GRANT ALL PRIVILEGES ON *.* TO 'canal'@'%' ;
+GRANT SELECT, SHOW VIEW, REPLICATION SLAVE, REPLICATION CLIENT ON *.* TO 'canal'@'%';
+-- GRANT ALL PRIVILEGES ON *.* TO 'canal'@'%' ; 需要具有SHOW VIEW 权限
 FLUSH PRIVILEGES;</pre>
 <p>针对已有的账户可直接通过grant
 
