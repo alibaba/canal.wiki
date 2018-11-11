@@ -19,7 +19,6 @@ client-adapter分为适配器和启动器两部分, 适配器为多个fat jar, �
 
 启动器为 SpringBoot 项目, 支持canal-client启动的同时提供相关REST管理接口, 运行目录结构为:
 ```
-canal-adapter-launcher.jar
 - bin
     restart.sh
     startup.bat
