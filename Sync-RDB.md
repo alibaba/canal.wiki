@@ -72,11 +72,10 @@ dbMapping:
 
 ## 3 RDB启动
 
-### 将目标库的jdbc jar包放入lib文件夹, 这里放入ojdbc6.jar
-
-### 启动canal-adapter启动器
+* 将目标库的jdbc jar包放入lib文件夹, 这里放入ojdbc6.jar (如果是其他数据库则放入对应的驱动)
+* 启动canal-adapter启动器
 ```
 bin/startup.sh
 ```
-### 验证
+* 验证
 修改mysql mytest.user表的数据, 将会自动同步到Oracle的MYTEST.TB_USER表下面, 并会打出DML的log
