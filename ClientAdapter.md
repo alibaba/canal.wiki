@@ -158,7 +158,8 @@ curl http://127.0.0.1:8081/count/hbase/mytest_person2.yml
 ### RDB适配器
 
 同步关系型数据库配置 : [[Sync-RDB]]
-支持的数据库列表:
+
+目前内置支持的数据库列表:
 1. MySQL
 2. Oracle
 3. Postgress
