@@ -1,3 +1,4 @@
+# 背景
 canal 1.1.1版本之后, 内置增加客户端数据同步功能, Client适配器整体介绍: [[ClientAdapter]]
 
 # HBase适配器
