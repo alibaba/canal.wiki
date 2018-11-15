@@ -26,6 +26,8 @@ client-adapter分为适配器和启动器两部分, 适配器为多个fat jar, �
     startup.sh
     stop.sh
 - lib
+   ...
+- plugin 
     client-adapter.logger-1.1.1-jar-with-dependencies.jar
     client-adapter.hbase-1.1.1-jar-with-dependencies.jar
     ...
@@ -35,7 +37,7 @@ client-adapter分为适配器和启动器两部分, 适配器为多个fat jar, �
         mytest_person2.yml
 - logs
 ```
-以上目录结构最终会打包成 canal-adapter-launcher.tar.gz 压缩包
+以上目录结构最终会打包成 canal-adapter-*.tar.gz 压缩包
 
 ## 二、启动器
 ### 2.1 启动器配置 application.yml
