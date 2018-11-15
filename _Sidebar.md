@@ -12,6 +12,8 @@
   * [[ClientExample]]
   * [[ClientAPI]]
   * [[ClientAdapter]]
+    * [[Sync HBase]]
+    * [[Sync RDB]]
 * [[AdminGuide]]
 * [[Performance]]
 * [[DevGuide]]
