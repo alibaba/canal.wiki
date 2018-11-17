@@ -55,7 +55,7 @@ ps. 针对复杂的一条update中包含多张表的更新时，大家可以观�
 1. C0为初始化的checkpoint，拿到所有满足订阅条件的表结构
 2. D1为binlog日志流中的DDL，它会有时间戳T的标签，用于记录不同D1/D2之间的先后关系
 3. 定时产生一个checkpoint cm，并保存对应的checkpoint时间戳
-4. 用户如果回溯位点到任意时间点Tx，对应的表结构就是 checkpint + ddl增量的结合
+4. 用户如果回溯位点到任意时间点Tx，对应的表结构就是 checkpoint + ddl增量的结合
 
 接口设计:
 ```plain
