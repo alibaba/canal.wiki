@@ -1,5 +1,6 @@
 <h2>几点说明：(mysql初始化)</h2>
-<p>a.  canal的原理是基于mysql binlog技术，所以这里一定需要开启mysql的binlog写入功能，建议配置binlog模式为row. </p> **针对阿里云RDS账号默认已经有binlog dump权限,不需要任何权限或者binlog设置,可以直接跳过这一步**
+<p>a.  canal的原理是基于mysql binlog技术，所以这里一定需要开启mysql的binlog写入功能，建议配置binlog模式为row. </p> 
+** 针对阿里云RDS账号默认已经有binlog dump权限,不需要任何权限或者binlog设置,可以直接跳过这一步 **
 <pre class="java" name="code">[mysqld]
 log-bin=mysql-bin #添加这一行就ok
 binlog-format=ROW #选择row模式
