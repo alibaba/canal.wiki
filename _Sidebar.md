@@ -14,6 +14,7 @@
   * [[ClientAdapter]]
     * [[Sync HBase]]
     * [[Sync RDB]]
+    * [[Sync ES]]
 * [[AdminGuide]]
 * [[Performance]]
 * [[DevGuide]]
