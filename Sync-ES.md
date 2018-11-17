@@ -2,6 +2,8 @@
 
 canal 1.1.1版本之后, 内置增加客户端数据同步功能, Client适配器整体介绍: [[ClientAdapter]]
 
+canal adapter 的 Elastic Search 版本支持6.x.x以上, 如需其它版本的es可替换依赖重新编译adapter-es
+
 ## ElasticSearch适配器
 ### 1 修改启动器配置: application.yml
 ```
