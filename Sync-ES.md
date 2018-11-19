@@ -54,7 +54,7 @@ esMapping:
         group by user_id) c on c.user_id=a.id"
 #  objFields:
 #    _labels: array:;           # 数组或者对象属性, array:; 代表以;字段里面是以;分隔的
-#    _obj: obj:{"test":"123"}
+#    _obj: object               # json对象
   etlCondition: "where a.c_time>='{0}'"     # etl 的条件参数
   commitBatch: 3000                         # 提交批大小
 ```
