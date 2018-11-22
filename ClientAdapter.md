@@ -141,8 +141,8 @@ curl http://127.0.0.1:8081/count/hbase/mytest_person2.yml
 ```
 最简单的处理, 将受到的变更事件通过日志打印的方式进行输出, 如配置所示, 只需要定义name: logger即可
 ...
-- outAdapters:
-      - name: logger
+      outerAdapters:                        
+      - name: logger 
 ```
 
 ### Hbase适配器
