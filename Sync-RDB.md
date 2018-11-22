@@ -12,7 +12,7 @@ RDB adapter 用于适配mysql到任意关系型数据库(需支持jdbc)的数据
 4. SQLServer
 5. ...
 
-## 1/ 修改启动器配置: application.yml, 这里以oracle目标库为例
+## 1 修改启动器配置: application.yml, 这里以oracle目标库为例
 ```
 canal.conf:
   canalServerHost: 127.0.0.1:11111
