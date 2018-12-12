@@ -493,7 +493,7 @@ drwxr-xr-x 2 jianghang jianghang  168 2013-03-19 17:04 spring  ## spring instanc
 <p>mysql 数据解析关注的表，Perl正则表达式.</p>
 <p>多个正则之间以逗号(,)分隔，转义符需要双斜杠(\\)</p>
 <p><br />常见例子：</p>
-<p>1. &nbsp;所有表：.* &nbsp; or &nbsp;.*\\..*<br />2. &nbsp;canal schema下所有表： canal\\..*<br />3. &nbsp;canal下的以canal打头的表：canal\\.canal.*<br />4. &nbsp;canal schema下的一张表：canal.test1</p>
+<p>1. &nbsp;所有表：.* &nbsp; or &nbsp;.*\\..*<br />2. &nbsp;canal schema下所有表： canal\\..*<br />3. &nbsp;canal下的以canal打头的表：canal\\.canal.*<br />4. &nbsp;canal schema下的一张表：canal\\.test1</p>
 <p>5. &nbsp;多个规则组合使用：canal\\..*,mysql.test1,mysql.test2 (逗号分隔)</p>
 </td>
 <td>.*\\..*</td>
