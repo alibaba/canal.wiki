@@ -49,7 +49,7 @@ canal.conf:
   flatMessage: true                         # 扁平message开关, 是否以json字符串形式投递数据, 仅在kafka/rocketMQ模式下有效
   batchSize: 50                             # 每次获取数据的批大小, 单位为K
   syncBatchSize: 1000                       # 每次同步的批数量
-  retries: 0                                # 重试次数
+  retries: 0                                # 重试次数, -1为无限重试
   timeout:                                  # 同步超时时间, 单位毫秒
   mode: tcp # kafka rocketMQ                # canal client的模式: tcp kafka rocketMQ
   srcDataSources:                           # 源数据库
