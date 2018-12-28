@@ -58,7 +58,7 @@ canal.conf:
       username: root                                            # jdbc 账号
       password: 121212                                          # jdbc 密码
   canalAdapters:                            # 适配器列表
-  - instance: example                       # canal instance Name or mq topic name
+  - instance: example                       # canal 实例名或者 MQ topic 名
     groups:                                 # 分组列表
     - groupId: g1                           # 分组id, 如果是MQ模式将用到该值
       outerAdapters:                        # 分组内适配器列表
@@ -156,7 +156,7 @@ curl http://127.0.0.1:8081/count/hbase/mytest_person2.yml
 目前内置支持的数据库列表:
 1. MySQL
 2. Oracle
-3. Postgress
+3. PostgresSQL
 4. SQLServer
 
 使用了JDBC driver,理论上支持绝大部分的关系型数据库
