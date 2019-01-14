@@ -64,7 +64,7 @@ dynamicTopic规则：
 ```
 canal.mq.dynamicTopic=examp2:.*;exmaple3:mytest\\..*,mytest2\\..*;example4:mytest3.user
 ```
-以topic名 ':' 正则规则作为配置, 多个topic配置之间以 ';'隔开, message会发送到所有复合规则的topic
+以topic名 ':' 正则规则作为配置, 多个topic配置之间以 ';'隔开, message会发送到所有符合规则的topic
 
 #### b. 修改canal 配置文件`vi /usr/local/canal/conf/canal.properties ` 
 ```
