@@ -24,7 +24,7 @@ See the page for quick start: [[ClientExample]].
 See the page for admin deploy guide : [[AdminGuide]]
 
 <h1>时序表结构</h1>
-New Feature: <a href="https://github.com/alibaba/canal/wiki/%E6%97%B6%E5%BA%8F%E8%A1%A8%E7%BB%93%E6%9E%84%E6%96%B9%E6%A1%88">TableMetaTSDB</a>
+New Feature: <a href="https://github.com/alibaba/canal/wiki/TableMetaTSDB">TableMetaTSDB</a>
 
 <h1>重要版本更新说明</h1>
 
