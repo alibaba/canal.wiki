@@ -123,7 +123,7 @@ canal 1.1.3版本之后, 支持配置格式：schema 或 schema.table，多个�
 * 例子4：test\\\\.* 指定匹配的表达式，针对匹配的表会发送到各自表名的topic上
 * 例子5：test,test1\\\\.test1，指定多个表达式，会将test库的表都发送到test的topic上，test1\\\\.test1的表发送到对应的test1_test1 topic上，其余的表发送到默认的canal.mq.topic值
 
-支持指定topic名称匹配：
+支持指定topic名称匹配, 配置格式：topicName:schema 或 schema.table，多个配置之间使用逗号分隔, 多组之间使用 ; 分隔
 * 例子：test:test,test1\\\\.test1;test2:test2,test3\\\\.test1 针对匹配的表会发送到指定的topic上
 
 大家可以结合自己的业务需求，设置匹配规则，建议MQ开启自动创建topic的能力
