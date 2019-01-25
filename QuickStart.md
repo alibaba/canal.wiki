@@ -79,6 +79,7 @@ canal.instance.filter.regex = .*\\..*
 <p> 说明：</p>
 <ul>
 <li>canal.instance.connectionCharset 代表数据库的编码方式对应到java中的编码类型，比如UTF-8，GBK , ISO-8859-1</li>
+<li>如果系统是1个cpu，需要将canal.instance.parser.parallel设置为false
 </ul>
 <p>4.   准备启动</p>
 <p> </p>
