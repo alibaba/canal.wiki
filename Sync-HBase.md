@@ -34,6 +34,8 @@ canal.conf:
 修改 conf/hbase/mytest_person.yml文件:
 ```
 dataSourceKey: defaultDS            # 对应application.yml中的datasourceConfigs下的配置
+destination: example                # 对应tcp模式下的canal instance或者MQ模式下的topic
+groupId:                            # 对应MQ模式下的groupId, 只会同步对应groupId的数据
 hbaseMapping:                       # mysql--HBase的单表映射配置
   mode: STRING                      # HBase中的存储类型, 默认统一存为String, 可选: #PHOENIX  #NATIVE   #STRING 
                                     # NATIVE: 以java类型为主, PHOENIX: 将类型转换为Phoenix对应的类型
