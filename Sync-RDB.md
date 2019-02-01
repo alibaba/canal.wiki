@@ -50,6 +50,7 @@ canal.conf:
 ```
 dataSourceKey: defaultDS        # 源数据源的key, 对应上面配置的srcDataSources中的值
 destination: example            # cannal的instance或者MQ的topic
+groupId:                        # 对应MQ模式下的groupId, 只会同步对应groupId的数据
 outerAdapterKey: oracle1        # adapter key, 对应上面配置outAdapters中的key
 concurrent: true                # 是否按主键hash并行同步, 并行同步的表必须保证主键不会更改及主键不能为其他同步表的外键!!
 dbMapping:
