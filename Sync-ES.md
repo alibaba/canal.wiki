@@ -35,6 +35,7 @@ adapter将会自动加载 conf/es 下的所有.yml结尾的配置文件
 ```
 dataSourceKey: defaultDS        # 源数据源的key, 对应上面配置的srcDataSources中的值
 destination: example            # cannal的instance或者MQ的topic
+groupId:                        # 对应MQ模式下的groupId, 只会同步对应groupId的数据
 esMapping:
   _index: mytest_user           # es 的索引名称
   _type: _doc                   # es 的doc名称
