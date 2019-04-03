@@ -71,6 +71,9 @@ canal.conf:
 2. 目前client adapter数据订阅的方式支持两种，直连canal server 或者 订阅kafka/RocketMQ的消息
 
 ### 2.2 使用远程配置(Mysql)
+
+可以使用远程配置(Mysql store，可扩展)作为统一配置管理
+
 #### 2.1.1 创建mysql schema
 ```
 CREATE SCHEMA `canal_manager` DEFAULT CHARACTER SET utf8mb4 ;
