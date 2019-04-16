@@ -51,7 +51,7 @@
 <li>metaManager (增量订阅&amp;消费信息管理器)</li>
 </ul>
 <h2>知识科普</h2>
-<p style="font-size: 14px; font-weight: normal; line-height: 21px;">mysql的Binlay Log介绍</p>
+<p style="font-size: 14px; font-weight: normal; line-height: 21px;">MySQL 的 Binary Log 介绍</p>
 <ul style="font-size: 14px; font-weight: normal; line-height: 21px;">
 <li><a href="http://dev.mysql.com/doc/refman/5.5/en/binary-log.html">http://dev.mysql.com/doc/refman/5.5/en/binary-log.html</a></li>
 <li><a href="http://www.taobaodba.com/html/474_mysqls-binary-log_details.html" style="line-height: 1.5;">http://www.taobaodba.com/html/474_mysqls-binary-log_details.html</a></li>
