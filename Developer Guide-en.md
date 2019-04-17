@@ -136,7 +136,7 @@ The server represents a running instance of Canal. To facilitate componentizatio
 
 ## Increment Subscription/Compusumption Design
 
-![img](https://camo.githubusercontent.com/db1debcfa50f4ebea1f56a1fa0e18a4e960cafcc/687474703a2f2f646c2e69746579652e636f6d2f75706c6f61642f6174746163686d656e742f303038302f333239372f39643765643133652d366138362d333836642d393266342d3835323233386334373562662e6a7067)
+![img](imgs/Canal-Meta-en.jpg)
 
 For the specific protocol format, please refer to: [CanalProtocol.proto](https://github.com/alibaba/canal/blob/master/protocol/src/main/java/com/alibaba/otter/canal/protocol/CanalProtocol.proto)
 
