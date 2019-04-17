@@ -14,7 +14,7 @@ Note:
 
   - EventParser (Access to the source data, simulating slave protocol to interact with master, protocol analysis)
   - EventSink (EventParser and EventStore Linker for data filtering, processing and dispatch)
-    Events (Data storage)
+  - EventStore (Data storage)
   - MetaManager (Incremental Subscription & consumption meta-info Manager)
 
   
