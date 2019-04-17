@@ -1,7 +1,7 @@
 <h3>目录</h3>
 
 * [[Home]]
-* [Introduction](Introduction.md) /  [简介](简介.md) 
+* [Introduction](Introduction.md) /  [简介](简介) 
 * Quick Start
   * [[QuickStart]]
   * [[Docker QuickStart]]
