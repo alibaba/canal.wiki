@@ -24,4 +24,4 @@
 * [[TableMetaTSDB]]
 * <a href="http://alibaba.github.com/canal/release.html">ReleaseNotes</a>
 * <a href="https://github.com/alibaba/canal/releases">Download</a>
-* [[FAQ]]
+* [[FAQ]] / [[常见问题解答]]
