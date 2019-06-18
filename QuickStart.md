@@ -70,7 +70,7 @@ canal.instance.defaultDatabaseName =
 canal.instance.connectionCharset = UTF-8
 
 #table regex
-canal.instance.filter.regex = .*\\..*
+canal.instance.filter.regex = .*\\\\..*
 
 #################################################
 </pre>
