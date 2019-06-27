@@ -27,8 +27,7 @@
 - 如果 canal 帮助到了您的业务，并且觉得这个产品还不错，请多多向您的朋友、同事推荐，感谢
 
 ## 交流渠道
-
-
+![](http://dl2.iteye.com/upload/attachment/0132/0165/7bdd2a61-d528-3184-b5ee-d363f5c9656c.png)
 
 ## QuickStart 
 See the page for quick start: [[QuickStart]].
