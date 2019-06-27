@@ -25,7 +25,11 @@
 - 如果您在使用 canal 过程中，发现 bug 或者有新的述求，欢迎提交 issue ，请按标准模板进行填写，以便我们快速进行定位和理解，从而解决问题或者精确实现您的诉求
 - 如果您希望参与到代码开发中来，欢迎提交 pull request([如何使用 pull request?](https://help.github.com/articles/using-pull-requests))，代码开发前，请在 IDE 中导入工程中的 codeformat.xml 文件 (intellij idea 请先安装 Eclipse Code Formatter 插件，再进行设置)
 - 如果 canal 帮助到了您的业务，并且觉得这个产品还不错，请多多向您的朋友、同事推荐，感谢
-  
+
+## 交流渠道
+
+
+
 ## QuickStart 
 See the page for quick start: [[QuickStart]].
 
