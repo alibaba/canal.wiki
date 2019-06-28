@@ -99,5 +99,5 @@
 ## 其他方式
 
 - canal 的 docker 模式快速启动，参考：[[Docker QuickStart]]
-- canal 链接 aliyun rds，参考：[[Aliyun RDS QuickStart]]
+- canal 链接 Aliyun RDS for MySQL，参考：[[Aliyun RDS QuickStart]]
 - canal 消息投递给 kafka/RocketMQ，参考：[[Canal-Kafka-RocketMQ-QuickStart]] 
