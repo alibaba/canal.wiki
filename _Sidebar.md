@@ -15,6 +15,7 @@
     * [[Sync HBase]]
     * [[Sync RDB]]
     * [[Sync ES]]
+* [[CanalAdmin]]
 * [[AdminGuide]]
 * [[Performance]]
 * [[DevGuide]]
