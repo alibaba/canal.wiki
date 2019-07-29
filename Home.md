@@ -27,7 +27,7 @@
 - 如果 canal 帮助到了您的业务，并且觉得这个产品还不错，请多多向您的朋友、同事推荐，感谢
 
 ## 交流渠道
-![](https://github.com/bucketli/simpletools/blob/master/IMG_1871.JPG?raw=true)
+![](https://github.com/bucketli/simpletools/blob/master/IMG_1871.png?raw=true)
 
 ## QuickStart 
 See the page for quick start: [[QuickStart]].
