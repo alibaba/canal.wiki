@@ -85,6 +85,7 @@ vi logs/admin.log
 ```
 
 此时代表canal-admin已经启动成功，可以通过 http://127.0.0.1:8089/ 访问，默认密码：admin/123456
+![](http://dl2.iteye.com/upload/attachment/0132/2304/446c77a6-d891-3640-b664-354002f24c47.png)
 
 6. 关闭
 ```
