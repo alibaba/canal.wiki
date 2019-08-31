@@ -24,9 +24,11 @@ canal-admin的核心模型主要有：
 #  集群运维
 
 1.  创建集群
+
 ![](http://dl2.iteye.com/upload/attachment/0132/2306/9cff7cc7-aba0-3d5e-ab06-ba7388e6e0dc.png)
 
 2. 集群变更
+
 ![](http://dl2.iteye.com/upload/attachment/0132/2308/c15965d8-c9fa-38e2-a0d1-a5e5395903ef.png)
 
 配置项：
@@ -37,6 +39,7 @@ canal-admin的核心模型主要有：
 # Server运维
 
 1.  新建Server
+
 ![](http://dl2.iteye.com/upload/attachment/0132/2310/cb98883b-4d19-3c98-9db1-6116caa34f3c.png)
 
 配置项：
@@ -48,6 +51,7 @@ canal-admin的核心模型主要有：
 *  metric端口， promethues的exporter监控数据端口 (未来会对接监控)
 
 2.  Server变更
+
 ![](http://dl2.iteye.com/upload/attachment/0132/2308/c15965d8-c9fa-38e2-a0d1-a5e5395903ef.png)
 
 配置项:
@@ -62,6 +66,7 @@ canal-admin的核心模型主要有：
 # Instance运维
 
 1. 创建Instance
+
 ![](http://dl2.iteye.com/upload/attachment/0132/2316/7f0fdebb-aec7-306b-8657-6657fe142e1b.png)
 
 instance配置比较简单，主要关注：
@@ -69,6 +74,7 @@ instance配置比较简单，主要关注：
 * instance.properties配置维护，可以载入默认模板进行修改
 
 2. Instance变更
+
 ![](http://dl2.iteye.com/upload/attachment/0132/2318/a0ef940f-f798-3233-9814-fa1c7ae9126f.png)
 
 配置项:
