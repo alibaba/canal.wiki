@@ -52,7 +52,7 @@ canal-admin的核心模型主要有：
 
 2.  Server变更
 
-![](http://dl2.iteye.com/upload/attachment/0132/2308/c15965d8-c9fa-38e2-a0d1-a5e5395903ef.png)
+![](http://dl2.iteye.com/upload/attachment/0132/2312/47ef4921-c76a-3564-80e7-dbff6b9b3942.png)
 
 配置项:
 * 配置，主要是维护单机模式的canal.properties配置，注意：挂载到集群模式的server，不允许单独编辑server的canal.properties配置，需要保持集群配置统一
