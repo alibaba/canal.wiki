@@ -15,7 +15,10 @@
     * [[Sync HBase]]
     * [[Sync RDB]]
     * [[Sync ES]]
-* [[CanalAdmin]]
+* Canal Admin
+  *  [[Canal Admin QuickStart]]
+  *  [[Canal Admin Guide]]
+  *  [[Canal Admin ServerGuide]]
 * [[AdminGuide]]
 * [[Performance]]
 * [[DevGuide]]
