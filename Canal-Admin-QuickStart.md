@@ -84,9 +84,11 @@ vi logs/admin.log
 2019-08-31 15:43:39.825 [main] INFO  o.s.b.a.web.servlet.WelcomePageHandlerMapping - Adding welcome page: class path resource [public/index.html]
 ```
 
-此时代表canal-admin已经启动成功，可以通过 http://127.0.0.1:8089/ 访问，just have fun!
+此时代表canal-admin已经启动成功，可以通过 http://127.0.0.1:8089/ 访问，默认密码：admin/123456
 
 6. 关闭
 ```
 sh bin/stop.sh
 ```
+
+just have fun!
