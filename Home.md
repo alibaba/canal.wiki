@@ -38,6 +38,10 @@ See the page for quick start: [[ClientExample]].
 ## AdminGuide
 See the page for admin deploy guide : [[AdminGuide]]
 
+## Canal-Admin WebUI
+
+See the page for admin deploy guide : [[Canal Admin Guide]]
+
 ## 重要版本更新说明
 
 canal 1.1.x 版本（[release_note](https://github.com/alibaba/canal/releases)）,性能与功能层面有较大的突破,重要提升包括:
@@ -63,7 +67,7 @@ canal 作为 MySQL binlog 增量获取和解析工具，可将变更记录投递
 
 ## 版本
 
-- 推荐版本：1.1.3
+- 推荐版本：1.1.4
 - [ReleaseNotes](http://alibaba.github.io/canal/release.html)
 - 下载发布包：[download](https://github.com/alibaba/canal/releases)
 - maven依赖 
@@ -72,6 +76,6 @@ canal 作为 MySQL binlog 增量获取和解析工具，可将变更记录投递
 <dependency>
     <groupId>com.alibaba.otter</groupId>
     <artifactId>canal.client</artifactId>
-    <version>1.1.3</version>
+    <version>1.1.4</version>
 </dependency>
 ```
