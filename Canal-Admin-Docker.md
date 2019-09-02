@@ -57,6 +57,8 @@ sh  run_admin.sh -e server.port=8089 \
 
 ## 运行效果
 
+![](http://dl2.iteye.com/upload/attachment/0132/2337/5d49eaac-92d4-3684-b142-2aa897022531.png)
+
 看到successful之后，就代表canal-admin启动成功，可以访问 http://127.0.0.1:8089/ ，默认账号密码: admin/123456
 
 # 配套启动Canal-Server Docker
