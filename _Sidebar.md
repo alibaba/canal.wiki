@@ -19,6 +19,7 @@
   *  [[Canal Admin QuickStart]]
   *  [[Canal Admin Guide]]
   *  [[Canal Admin ServerGuide]]
+  *  [[Canal Admin Docker]]
 * [[AdminGuide]]
 * [[Performance]]
 * [[DevGuide]]
