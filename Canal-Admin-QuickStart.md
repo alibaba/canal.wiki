@@ -110,6 +110,8 @@ canal.admin.passwd = 4ACFE3202A5FF5CF467898FC58AAB1D615029441
 canal.admin.register.auto = true
 canal.admin.register.cluster =
 ```
-其中的参数和canal-admin端对应，启动admin-server即可。
+启动admin-server即可。
+
+或在启动命令中使用参数：sh bin/startup.sh local 指定配置
 
 just have fun!
