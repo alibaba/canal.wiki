@@ -93,6 +93,7 @@ sh bin/stop.sh
 ```
 
 7. canal-server端配置
+
 使用canal_local.properties的配置覆盖canal.properties
 ```
 # register ip
