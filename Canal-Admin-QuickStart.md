@@ -44,8 +44,8 @@ spring:
 spring.datasource:
   # 修改MySQL元数据库的地址、账号、密码等
   url: jdbc:mysql://127.0.0.1:3306/canal_manager?useUnicode=true&characterEncoding=UTF-8&useSSL=false
-  username: root
-  password: 121212
+  username: canal
+  password: canal
   driver-class-name: com.mysql.jdbc.Driver
   hikari:
     maximum-pool-size: 10
@@ -91,5 +91,22 @@ vi logs/admin.log
 ```
 sh bin/stop.sh
 ```
+
+7. canal-server端配置
+使用canal_local.properties的配置覆盖canal.properties
+```
+# register ip
+canal.register.ip =
+
+# canal admin config
+canal.admin.manager = 127.0.0.1:8089
+canal.admin.port = 11110
+canal.admin.user = admin
+canal.admin.passwd = 4ACFE3202A5FF5CF467898FC58AAB1D615029441
+# admin auto register
+canal.admin.register.auto = true
+canal.admin.register.cluster =
+```
+其中的参数和canal-admin端对应，启动admin-server即可。
 
 just have fun!
