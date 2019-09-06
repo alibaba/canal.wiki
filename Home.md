@@ -7,10 +7,13 @@
 
 ## 项目介绍
 
-**名称：canal [kə'næl]**
-**译意： 水道/管道/沟渠**
-**产品定位： 基于数据库增量日志解析，提供增量数据订阅和消费**
-**关键词： MySQL binlog parser / real-time / queue&topic / index build**
+**名称:canal [kə'næl]**
+
+**译意:水道/管道/沟渠**
+
+**产品定位:基于数据库增量日志解析，提供增量数据订阅和消费**
+
+**关键词:MySQL binlog parser / real-time / queue&topic / index build**
 
 ## 工作原理
 
