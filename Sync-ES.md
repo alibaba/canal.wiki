@@ -27,6 +27,8 @@ canal.conf:
       - name: es
         hosts: 127.0.0.1:9300               # es 集群地址, 逗号分隔
         properties:
+          mode: transport # or rest         # 可指定transport模式或者rest模式
+          # security.auth: test:123456      # only used for rest mode
           cluster.name: elasticsearch       # es cluster name
 ```
 adapter将会自动加载 conf/es 下的所有.yml结尾的配置文件
