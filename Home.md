@@ -7,7 +7,7 @@
 
 ## 简介
 
-![](https://github.com/bucketli/simpletools/blob/master/IMG_2001.png?raw=true)
+![](https://github.com/bucketli/simpletools/blob/master/main_func_v2.png?raw=true)
 
 **canal [kə'næl]**，译意为水道/管道/沟渠，主要用途是基于 MySQL 数据库增量日志解析，提供增量数据订阅和消费
 
@@ -23,7 +23,7 @@
 - 如果 canal 帮助到了您的业务，并且觉得这个产品还不错，请多多向您的朋友、同事推荐，感谢
 
 ## 交流渠道
-![](https://github.com/bucketli/simpletools/blob/master/IMG_1990.png?raw=true)
+![](https://github.com/bucketli/simpletools/blob/master/IMG_2001.png?raw=true)
 
 ## QuickStart 
 See the page for quick start: [[QuickStart]].
