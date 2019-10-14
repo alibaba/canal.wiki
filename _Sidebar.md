@@ -20,8 +20,10 @@
   *  [[Canal Admin Guide]]
   *  [[Canal Admin ServerGuide]]
   *  [[Canal Admin Docker]]
+* Canal Performance
+  * [[Performance]]
+  * [[Canal MQ Performance]]
 * [[AdminGuide]]
-* [[Performance]]
 * [[DevGuide]]
 * [[BinlogChange(Mysql5.6)]]
 * [[BinlogChange(MariaDB)]]
