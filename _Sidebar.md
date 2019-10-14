@@ -21,7 +21,7 @@
   *  [[Canal Admin ServerGuide]]
   *  [[Canal Admin Docker]]
 * Canal Performance
-  * [Canal Server Performance](https://github.com/alibaba/canal/wiki/performance)
+  * [Canal Performance](https://github.com/alibaba/canal/wiki/performance)
   * [[Canal MQ Performance]]
 * [[AdminGuide]]
 * [[DevGuide]]
