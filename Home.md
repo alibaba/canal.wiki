@@ -23,7 +23,8 @@
 - 如果 canal 帮助到了您的业务，并且觉得这个产品还不错，请多多向您的朋友、同事推荐，感谢
 
 ## 交流渠道
-![](http://offlord.com/images/canal20191221.png)
+先加管理员，后拉群
+![](http://offlord.com/images/mine.png)
 
 ## QuickStart 
 See the page for quick start: [[QuickStart]].
