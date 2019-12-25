@@ -129,6 +129,3 @@ canal.instance.tsdb.dbPassword=canal
 
 # 最后
   目前canal 1.0.26最新版已经默认开启了时序表结构的能力，just have fun !
-  
-<span data-type="color" style="color:#F5222D;">  有限的福利：canal高级交流微信群，限时加入</span>
-![image.png | center | 214x283](https://cdn.yuque.com/lark/2018/png/5565/1522156005905-520e79ad-2d63-4a6e-a2f9-fcb381bf422f.png "")
