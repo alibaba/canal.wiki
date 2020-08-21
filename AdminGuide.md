@@ -470,7 +470,7 @@ cp -R example example2/</pre>
 -rwxrwxrwx 1 jianghang jianghang 1677 2013-03-19 15:03 canal.properties  ##系统配置
 drwxr-xr-x 2 jianghang jianghang   88 2013-03-19 15:03 example  ## instance配置
 -rwxrwxrwx 1 jianghang jianghang 1840 2013-03-19 15:03 logback.xml ## 日志文件
-drwxr-xr-x 2 jianghang jianghang  168 2013-03-19 17:04 spring  ## spring instance莫把呢
+drwxr-xr-x 2 jianghang jianghang  168 2013-03-19 17:04 spring  ## spring instance目录
 </pre>
 &nbsp;
 <p>&nbsp;</p>
