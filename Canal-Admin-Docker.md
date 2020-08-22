@@ -50,7 +50,15 @@ wget https://raw.githubusercontent.com/alibaba/canal/master/docker/run_admin.sh
 sh  run_admin.sh -e server.port=8089 \
          -e canal.adminUser=admin \
          -e canal.adminPasswd=admin
+
+# 指定外部的mysql作为admin的库
+sh  run_admin.sh -e server.port=8089 \
+         -e spring.datasource.address=xxx \
+         -e spring.datasource.database=xx \
+         -e spring.datasource.username=xx 
+         -e spring.datasource.password=xx
 ```
+
 
 注意点：
 * -e参数里可以指定以前application.yml里所有配置的key和value，springboot启动时会读取-e指定的变量
