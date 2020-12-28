@@ -26,7 +26,9 @@
 
 - 先加管理员，后拉群
 
-![](https://canalopensource.oss-cn-hangzhou.aliyuncs.com/system.jpeg){:height="50%" width="50%"}
+<span style="height:100px;width:100px">
+![](https://canalopensource.oss-cn-hangzhou.aliyuncs.com/system.jpeg){:height="100px" width="100px"}
+</span>
 
 ## QuickStart 
 See the page for quick start: [[QuickStart]].
