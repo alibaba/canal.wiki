@@ -25,7 +25,7 @@
 ## 交流渠道
 
 - 先加管理员，后拉群
-<img src="https://canalopensource.oss-cn-hangzhou.aliyuncs.com/system.jpeg" height="50%" width="50%"/>
+<img src="https://canalopensource.oss-cn-hangzhou.aliyuncs.com/system.jpeg" height="30%" width="30%"/>
 
 ## QuickStart 
 See the page for quick start: [[QuickStart]].
