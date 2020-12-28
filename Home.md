@@ -28,6 +28,8 @@
 
 ![](https://canalopensource.oss-cn-hangzhou.aliyuncs.com/system.jpeg){:height="100px" width="100px"}
 
+<img src="https://canalopensource.oss-cn-hangzhou.aliyuncs.com/system.jpeg" height="100px" width="100px"/>
+
 ## QuickStart 
 See the page for quick start: [[QuickStart]].
 
