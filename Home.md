@@ -7,7 +7,7 @@
 
 ## 简介
 
-![](https://canalopensource.oss-cn-hangzhou.aliyuncs.com/system.jpeg)
+![]()
 
 **canal [kə'næl]**，译意为水道/管道/沟渠，主要用途是基于 MySQL 数据库增量日志解析，提供增量数据订阅和消费
 
@@ -26,7 +26,7 @@
 
 - 先加管理员，后拉群
 
-![](http://offlord.com/images/mine.png)
+![](https://canalopensource.oss-cn-hangzhou.aliyuncs.com/system.jpeg)
 
 ## QuickStart 
 See the page for quick start: [[QuickStart]].
