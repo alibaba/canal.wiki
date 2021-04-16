@@ -50,10 +50,10 @@ vi conf/example/instance.properties
       </tr>
       <tr height="34px">
         <td rowspan="1" colSpan="1">
-          <div data-type="p">canal.instance.rds.accesskey</div>
+          <div data-type="p">canal.aliyun.accessKey</div>
         </td>
         <td rowspan="1" colSpan="1">
-          <div data-type="p">aliyun账号的ak信息 (如果不需要在本地binlog超过18小时被清理后自动下载oss上的binlog，可以忽略该值)
+          <div data-type="p">aliyun账号的ak信息 (如果不需要在本地binlog超过18小时被清理后自动下载oss上的binlog，可以忽略该值)。注意：如果是1.1.0的老版本对应的参数名为canal.instance.rds.accesskey
           </div>
         </td>
         <td rowspan="1" colSpan="1">
@@ -62,11 +62,11 @@ vi conf/example/instance.properties
       </tr>
       <tr height="34px">
         <td rowspan="1" colSpan="1">
-          <div data-type="p">canal.instance.rds.secretkey</div>
+          <div data-type="p">canal.aliyun.secretKey</div>
         </td>
         <td rowspan="1" colSpan="1">
           <div data-type="p">aliyun账号的sk信息</div>
-          <div data-type="p">(如果不需要在本地binlog超过18小时被清理后自动下载oss上的binlog，可以忽略该值)</div>
+          <div data-type="p">(如果不需要在本地binlog超过18小时被清理后自动下载oss上的binlog，可以忽略该值。注意：如果是1.1.0的老版本对应的参数名为canal.instance.rds.secretkey)</div>
         </td>
         <td rowspan="1" colSpan="1">
           <div data-type="p">无</div>
