@@ -17,9 +17,9 @@ canal-admin Dockerfile文件：[https://github.com/alibaba/canal/blob/master/doc
 1. 访问docker hub获取最新的版本
 访问：https://hub.docker.com/r/canal/canal-admin/tags/
 
-2. 下载对应的版本，比如最新版为1.1.4
+2. 下载对应的版本，比如最新版为1.1.5
 ```plain
-docker pull canal/canal-admin:v1.1.4
+docker pull canal/canal-admin:v1.1.5
 ```
 
 ## 本地编译
