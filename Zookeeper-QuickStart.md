@@ -11,9 +11,9 @@
 ### 2.1 下载源码包，并解压
 官网下载地址：`http://www.apache.org/dyn/closer.cgi/zookeeper`
 ```
-wget http://mirror.olnevhost.net/pub/apache/zookeeper/zookeeper-3.4.11/zookeeper-3.4.11.tar.gz
-tar zxvf zookeeper-3.4.11.tar.gz  
-mv zookeeper-3.4.11 /usr/local/zookeeper
+wget http://mirror.olnevhost.net/pub/apache/zookeeper/zookeeper-3.5.9/apache-zookeeper-3.5.9-bin.tar.gz
+tar zxvf apache-zookeeper-3.5.9-bin.tar.gz
+mv apache-zookeeper-3.5.9-bin /usr/local/zookeeper
 ```
 ### 2.2 修改环境变量
 编辑 /etc/profile 文件, 在文件末尾添加以下环境变量配置:
