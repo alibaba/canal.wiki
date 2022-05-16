@@ -40,6 +40,8 @@ select password('admin')
 +-------------------------------------------+
 | *4ACFE3202A5FF5CF467898FC58AAB1D615029441 |
 +-------------------------------------------+
+
+# 如果遇到mysql8.0，可以使用select upper(sha1(unhex(sha1('admin'))))
 ```
 请注意几点：
 1.  这个密码方式，同样对于canal.user.passwd有效 (1.1.4新增的，用于控制用户访问canal-server的订阅binlog的ACL机制)
