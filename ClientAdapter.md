@@ -80,7 +80,7 @@ CREATE SCHEMA `canal_manager` DEFAULT CHARACTER SET utf8mb4 ;
 ```
 #### 2.1.2 初始化数据
 
-使用manager_ddl.sql脚本建表并初始化Demo数据，其中canal_config表id=2的数据对应adapter下的application.yml文件，canal_adapter_config表对应每个adapter的子配置文件
+使用[canal_manager.sql](https://raw.githubusercontent.com/alibaba/canal/master/admin/admin-web/src/main/resources/canal_manager.sql)脚本建表并初始化Demo数据，其中canal_config表id=2的数据对应adapter下的application.yml文件，canal_adapter_config表对应每个adapter的子配置文件
 
 #### 2.1.3 修改bootstrap.yml配置
 ```
