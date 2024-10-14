@@ -8,6 +8,7 @@
   * [[Canal Kafka/RocketMQ QuickStart]]
   * [[Aliyun RDS QuickStart]]
   * [[Prometheus QuickStart]]
+  * [K8S Helm Chart QuickStart](https://github.com/alibaba/canal/blob/master/charts/README.md)
 * Client Guide
   * [[ClientExample]]
   * [[ClientAPI]]
