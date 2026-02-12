@@ -67,7 +67,7 @@ canal 作为 MySQL binlog 增量获取和解析工具，可将变更记录投递
 
 ## 版本
 
-- 推荐版本：1.1.4
+- 推荐版本：1.1.8
 - [ReleaseNotes](http://alibaba.github.io/canal/release.html)
 - 下载发布包：[download](https://github.com/alibaba/canal/releases)
 - maven依赖 
@@ -76,6 +76,6 @@ canal 作为 MySQL binlog 增量获取和解析工具，可将变更记录投递
 <dependency>
     <groupId>com.alibaba.otter</groupId>
     <artifactId>canal.client</artifactId>
-    <version>1.1.4</version>
+    <version>1.1.8</version>
 </dependency>
 ```
